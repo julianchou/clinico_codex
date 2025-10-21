@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科林儀器戰情室｜POS 即時事件監控</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="war-room-body pos-body">
+  <header class="war-room-header">
+    <div class="wr-brand">
+      <span class="wr-brand-mark">CL</span>
+      <div>
+        <p class="wr-brand-title">POS 即時事件監控</p>
+        <p class="wr-brand-sub">Omni-channel Operations Command</p>
+      </div>
+    </div>
+    <div class="wr-header-meta">
+      <div class="wr-meta-clock" data-clock>2025-10-21 14:32</div>
+      <div class="scenario-toggle" role="group" aria-label="情境切換">
+        <button type="button" class="chip active" data-scenario="today">今日營運</button>
+        <button type="button" class="chip" data-scenario="campaign">活動高峰</button>
+        <button type="button" class="chip" data-scenario="support">售後高峰</button>
+      </div>
+      <div class="wr-header-actions">
+        <a class="wr-link-pill" href="demo.html">戰情室總覽</a>
+        <a class="wr-link-pill" href="demo-customer360.html">Customer 360</a>
+        <a class="wr-link-pill" href="demo-pos.html">POS 即時事件</a>
+        <a class="wr-link-pill" href="demo-store.html">門市智慧儀表板</a>
+        <a class="wr-link-pill" href="demo-sla.html">售後 SLA</a>
+        <a class="wr-link-pill" href="demo-exec.html">Executive Cockpit</a>
+        <a class="wr-link-pill" href="demo-data.html">資料治理中心</a>
+        <a class="wr-link-pill ghost" href="index.html">返回官方頁面</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="war-room-main pos-main">
+    <section class="wr-control-bar">
+      <div>
+        <h1>POS 即時事件總覽</h1>
+        <p data-scenario-note>當前情境：今日營運 — 線上線下交易整體同步穩定。</p>
+      </div>
+      <div class="wr-summary-cards">
+        <article>
+          <span>今日交易</span>
+          <strong data-scenario-value data-today="482" data-campaign="768" data-support="398">482</strong>
+        </article>
+        <article>
+          <span>同步延遲</span>
+          <strong data-scenario-value data-today="0.8s" data-campaign="1.6s" data-support="2.4s">0.8s</strong>
+        </article>
+        <article>
+          <span>異常事件</span>
+          <strong data-scenario-value data-today="4" data-campaign="11" data-support="18">4</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="pos-grid pos-kpi">
+      <article class="wr-card wr-kpi">
+        <header>線下營收</header>
+        <strong data-scenario-value data-today="$ 12.3M" data-campaign="$ 16.5M" data-support="$ 9.8M">$ 12.3M</strong>
+        <p class="trend up" data-scenario-trend data-today="+9% WoW" data-campaign="+25% WoW" data-support="-11% WoW" data-today-class="up" data-campaign-class="up" data-support-class="down">+9% WoW</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>線上營收</header>
+        <strong data-scenario-value data-today="$ 6.1M" data-campaign="$ 8.4M" data-support="$ 5.1M">$ 6.1M</strong>
+        <p class="trend up" data-scenario-trend data-today="+7% WoW" data-campaign="+31% WoW" data-support="-6% WoW" data-today-class="up" data-campaign-class="up" data-support-class="down">+7% WoW</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>平均客單</header>
+        <strong data-scenario-value data-today="$ 18,200" data-campaign="$ 21,600" data-support="$ 16,000">$ 18,200</strong>
+        <p class="trend stable" data-scenario-trend data-today="+0.4%" data-campaign="+3.2%" data-support="-1.8%" data-today-class="stable" data-campaign-class="up" data-support-class="down">+0.4%</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>O2O 轉換率</header>
+        <strong data-scenario-value data-today="34%" data-campaign="41%" data-support="27%">34%</strong>
+        <p class="trend up" data-scenario-trend data-today="+4pt" data-campaign="+11pt" data-support="-5pt" data-today-class="up" data-campaign-class="up" data-support-class="down">+4pt</p>
+      </article>
+    </section>
+
+    <section class="pos-grid pos-main-grid">
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>即時事件 Feed</h2>
+            <p>最新 15 筆線上 / 線下交易事件</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">全部</button>
+            <button type="button" class="chip">門市</button>
+            <button type="button" class="chip">電商</button>
+            <button type="button" class="chip">退貨</button>
+          </div>
+        </header>
+        <div class="pos-events">
+          <div class="event-feed compact">
+            <article>
+              <header>
+                <span class="event-type">門市</span>
+                <span class="event-time">14:28:09</span>
+              </header>
+              <p><strong>台中公益門市</strong> 成交 AVERSON A90，金額 $94,000。</p>
+              <ul class="muted">
+                <li>新會員：周庭瑄</li>
+                <li>資料同步：完成</li>
+              </ul>
+            </article>
+            <article>
+              <header>
+                <span class="event-type">電商</span>
+                <span class="event-time">14:22:41</span>
+              </header>
+              <p><strong>睡得美商城</strong> 完成 CPAP 濾網預購，金額 $1,480。</p>
+              <ul class="muted">
+                <li>庫存提醒：新莊倉庫 12 件</li>
+                <li>狀態：等待撿貨</li>
+              </ul>
+            </article>
+            <article>
+              <header>
+                <span class="event-type alert">異常</span>
+                <span class="event-time">14:18:30</span>
+              </header>
+              <p><strong>台北站前門市</strong> 退貨交易 #TX-7845 重送失敗。</p>
+              <ul class="muted">
+                <li>原因：網路連線中斷</li>
+                <li>動作：轉入重送佇列</li>
+              </ul>
+            </article>
+            <article>
+              <header>
+                <span class="event-type">門市</span>
+                <span class="event-time">14:12:52</span>
+              </header>
+              <p><strong>高雄左營門市</strong> 成交睡眠照護方案，金額 $42,500。</p>
+              <ul class="muted">
+                <li>客戶：羅偉凡（VIP）</li>
+                <li>資料同步：完成</li>
+              </ul>
+            </article>
+            <article>
+              <header>
+                <span class="event-type">電商</span>
+                <span class="event-time">14:06:11</span>
+              </header>
+              <p><strong>助聽器配件商城</strong> 完成耳模預購，金額 $5,800。</p>
+              <ul class="muted">
+                <li>庫存：台北倉 8 件</li>
+                <li>物流：預計 10/23 出貨</li>
+              </ul>
+            </article>
+          </div>
+          <aside class="pos-event-stats">
+            <div>
+              <span>資料重送</span>
+              <strong data-scenario-value data-today="3" data-campaign="8" data-support="14">3</strong>
+              <p class="muted">重送成功率 99.2%</p>
+            </div>
+            <div>
+              <span>串接 API</span>
+              <strong>128</strong>
+              <p class="muted">今日呼叫量 52,438 次</p>
+            </div>
+            <div>
+              <span>最長延遲</span>
+              <strong data-scenario-value data-today="2.1 秒" data-campaign="3.6 秒" data-support="6.4 秒">2.1 秒</strong>
+              <p class="muted">來自南區門市 POS</p>
+            </div>
+          </aside>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>資料同步狀態</h2>
+          <button type="button" class="chip ghost">查看 ETL 任務</button>
+        </header>
+        <ul class="pos-sync">
+          <li>
+            <strong>POS → DWH</strong>
+            <p class="muted">即時事件 <span data-scenario-value data-today="0.8s" data-campaign="1.4s" data-support="2.2s">0.8s</span> / 批次匯入 05:00 完成</p>
+          </li>
+          <li>
+            <strong>電商 → DWH</strong>
+            <p class="muted">即時事件 <span data-scenario-value data-today="0.6s" data-campaign="1.2s" data-support="1.9s">0.6s</span> / 批次匯入 02:00 完成</p>
+          </li>
+          <li>
+            <strong>退貨 / 調撥</strong>
+            <p class="muted">異常事件 <span data-scenario-value data-today="2" data-campaign="6" data-support="11">2</span> / 正在重送 1 筆</p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>庫存熱度與補貨建議</h2>
+          <button type="button" class="chip ghost">開啟庫存儀表</button>
+        </header>
+        <div class="pos-inventory">
+          <div>
+            <span>熱門商品</span>
+            <strong>AVERSON A90</strong>
+            <p class="muted">台北倉存量 <span data-scenario-value data-today="32" data-campaign="18" data-support="22">32</span>，建議補貨 20 件</p>
+          </div>
+          <div>
+            <span>庫存偏低</span>
+            <strong>SmartFit 耳模</strong>
+            <p class="muted">台中倉剩 <span data-scenario-value data-today="9" data-campaign="6" data-support="4">9</span> 件，建議跨倉調撥</p>
+          </div>
+          <div>
+            <span>滯銷提醒</span>
+            <strong>ClinicAir 滅菌器</strong>
+            <p class="muted">新竹倉 28 件，30 日無銷售，建議移轉</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>事件追蹤 & 排查助手</h2>
+            <p>針對異常事件提供排查建議與狀態</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">本日</button>
+            <button type="button" class="chip">本週</button>
+          </div>
+        </header>
+        <div class="pos-troubleshoot">
+          <div class="pos-tracker">
+            <table class="sla-table compact">
+              <thead>
+                <tr>
+                  <th>事件</th>
+                  <th>來源</th>
+                  <th>原因</th>
+                  <th>狀態</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#EV-7845</td>
+                  <td>台北站前</td>
+                  <td>門市網路中斷</td>
+                  <td><span class="status status-alert">排查中</span></td>
+                </tr>
+                <tr>
+                  <td>#EV-7851</td>
+                  <td>睡得美商城</td>
+                  <td>API Token 過期</td>
+                  <td><span class="status status-warning">待重送</span></td>
+                </tr>
+                <tr>
+                  <td>#EV-7860</td>
+                  <td>台南永康</td>
+                  <td>POS 延遲 > 5 秒</td>
+                  <td><span class="status status-info">監控中</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <aside class="pos-troubleshoot-advice">
+            <h3>排查助手</h3>
+            <ul class="c360-list muted">
+              <li>建議檢查台北站前門市網路，並切換備援線路。</li>
+              <li>睡得美商城已更新 Token，請重送未完成訂單。</li>
+              <li>台南永康 POS 建議夜間進行版本更新。</li>
+            </ul>
+            <button type="button" class="btn ghost small">產生支援票證</button>
+          </aside>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="war-room-footer">
+    <div class="footer-container">
+      <p>&copy; 2025 Clinico 科林儀器股份有限公司. POS 即時事件監控 Demo。</p>
+      <p class="footer-note">本畫面為戰情室模擬環境，資料僅供展示之用。</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

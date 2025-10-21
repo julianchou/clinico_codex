@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科林儀器戰情室｜資料治理中心</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="war-room-body data-body">
+  <header class="war-room-header">
+    <div class="wr-brand">
+      <span class="wr-brand-mark">CL</span>
+      <div>
+        <p class="wr-brand-title">資料治理中心</p>
+        <p class="wr-brand-sub">Data Governance &amp; Security Command</p>
+      </div>
+    </div>
+    <div class="wr-header-meta">
+      <div class="wr-meta-clock" data-clock>2025-10-21 14:32</div>
+      <div class="scenario-toggle" role="group" aria-label="情境切換">
+        <button type="button" class="chip active" data-scenario="today">今日營運</button>
+        <button type="button" class="chip" data-scenario="campaign">活動高峰</button>
+        <button type="button" class="chip" data-scenario="support">售後高峰</button>
+      </div>
+      <div class="wr-header-actions">
+        <a class="wr-link-pill" href="demo.html">戰情室總覽</a>
+        <a class="wr-link-pill" href="demo-customer360.html">Customer 360</a>
+        <a class="wr-link-pill" href="demo-pos.html">POS 即時事件</a>
+        <a class="wr-link-pill" href="demo-store.html">門市智慧儀表板</a>
+        <a class="wr-link-pill" href="demo-sla.html">售後 SLA</a>
+        <a class="wr-link-pill" href="demo-exec.html">Executive Cockpit</a>
+        <a class="wr-link-pill" href="demo-data.html">資料治理中心</a>
+        <a class="wr-link-pill ghost" href="index.html">返回官方頁面</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="war-room-main data-main">
+    <section class="wr-control-bar">
+      <div>
+        <h1>資料治理即時狀態</h1>
+        <p data-scenario-note>當前情境：今日營運 — 資料同步延遲 0.9 秒，整體品質穩定。</p>
+      </div>
+      <div class="wr-summary-cards">
+        <article>
+          <span>資料健康分數</span>
+          <strong data-scenario-value data-today="96" data-campaign="92" data-support="88">96</strong>
+        </article>
+        <article>
+          <span>主資料待清理</span>
+          <strong data-scenario-value data-today="42" data-campaign="58" data-support="73">42</strong>
+        </article>
+        <article>
+          <span>API 異常</span>
+          <strong data-scenario-value data-today="3" data-campaign="8" data-support="12">3</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="data-kpi-grid">
+      <article class="wr-card wr-kpi">
+        <header>資料完整度</header>
+        <strong data-scenario-value data-today="99.4%" data-campaign="98.1%" data-support="96.5%">99.4%</strong>
+        <p class="trend up" data-scenario-trend data-today="+0.3pt" data-campaign="-1.2pt" data-support="-2.8pt" data-today-class="up" data-campaign-class="down" data-support-class="down">+0.3pt</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>資料延遲</header>
+        <strong data-scenario-value data-today="0.9 秒" data-campaign="1.8 秒" data-support="2.7 秒">0.9 秒</strong>
+        <p class="trend down" data-scenario-trend data-today="-0.1 秒" data-campaign="+0.7 秒" data-support="+1.2 秒" data-today-class="down" data-campaign-class="up" data-support-class="up">-0.1 秒</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>API 錯誤率</header>
+        <strong data-scenario-value data-today="0.21%" data-campaign="0.38%" data-support="0.62%">0.21%</strong>
+        <p class="trend down" data-scenario-trend data-today="-0.04pt" data-campaign="+0.09pt" data-support="+0.18pt" data-today-class="down" data-campaign-class="up" data-support-class="up">-0.04pt</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>稽核待辦</header>
+        <strong data-scenario-value data-today="6" data-campaign="9" data-support="12">6</strong>
+        <p class="trend stable" data-scenario-trend data-today="穩定" data-campaign="+2" data-support="+4" data-today-class="stable" data-campaign-class="up" data-support-class="up">穩定</p>
+      </article>
+    </section>
+
+    <section class="data-main-grid">
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>資料健康趨勢</h2>
+            <p>近 30 日資料品質指標與重複/缺失項目</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">30 日</button>
+            <button type="button" class="chip">90 日</button>
+            <button type="button" class="chip">年度</button>
+          </div>
+        </header>
+        <div class="data-health">
+          <div class="data-health-chart">
+            <div class="data-health-bars">
+              <div style="--value:92%"></div>
+              <div style="--value:94%"></div>
+              <div style="--value:96%"></div>
+              <div style="--value:95%"></div>
+              <div style="--value:97%"></div>
+              <div style="--value:96%"></div>
+              <div style="--value:98%"></div>
+              <div style="--value:97%"></div>
+              <div style="--value:96%"></div>
+              <div style="--value:94%"></div>
+              <div style="--value:95%"></div>
+              <div style="--value:96%"></div>
+              <div class="data-health-forecast" style="--value:95%"></div>
+              <div class="data-health-forecast" style="--value:94%"></div>
+              <div class="data-health-forecast" style="--value:93%"></div>
+            </div>
+            <div class="data-health-metrics">
+              <div>
+                <span>重複客戶</span>
+                <strong data-scenario-value data-today="42 筆" data-campaign="58 筆" data-support="73 筆">42 筆</strong>
+              </div>
+              <div>
+                <span>缺失欄位</span>
+                <strong data-scenario-value data-today="18 筆" data-campaign="32 筆" data-support="46 筆">18 筆</strong>
+              </div>
+              <div>
+                <span>治理進度</span>
+                <strong data-scenario-value data-today="68%" data-campaign="62%" data-support="54%">68%</strong>
+              </div>
+              <div>
+                <span>下一次稽核</span>
+                <strong>2025-11-15</strong>
+              </div>
+            </div>
+          </div>
+          <aside class="data-health-tasks">
+            <div>
+              <span>客戶主資料整併</span>
+              <strong>負責：資料團隊</strong>
+              <p class="muted">預計於 10/30 前完成。</p>
+            </div>
+            <div>
+              <span>產品資料補強</span>
+              <strong>負責：供應管理</strong>
+              <p class="muted">缺失欄位 12 項，已分派處理。</p>
+            </div>
+            <div>
+              <span>API 權限巡檢</span>
+              <strong>負責：IT 安全</strong>
+              <p class="muted">需確認 3 支外部服務 Token。</p>
+            </div>
+          </aside>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>API 性能監控</h2>
+          <button type="button" class="chip ghost">檢視 API 儀表</button>
+        </header>
+        <ul class="data-api">
+          <li>
+            <strong>POS 事件 API</strong>
+            <p class="muted">平均延遲 <span data-scenario-value data-today="0.7s" data-campaign="1.4s" data-support="2.1s">0.7s</span>｜錯誤率 0.18%</p>
+          </li>
+          <li>
+            <strong>電商訂單 API</strong>
+            <p class="muted">平均延遲 <span data-scenario-value data-today="0.6s" data-campaign="1.2s" data-support="1.8s">0.6s</span>｜錯誤率 0.12%</p>
+          </li>
+          <li>
+            <strong>資料治理 API</strong>
+            <p class="muted">平均延遲 <span data-scenario-value data-today="0.4s" data-campaign="0.9s" data-support="1.6s">0.4s</span>｜錯誤率 0.05%</p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>主資料清理進度</h2>
+          <button type="button" class="chip ghost">開啟治理看板</button>
+        </header>
+        <div class="data-mdm-progress">
+          <div>
+            <span>客戶主檔</span>
+            <strong data-scenario-value data-today="68%" data-campaign="61%" data-support="54%">68%</strong>
+            <p class="muted">重複合併中，預計 10/30 完成。</p>
+          </div>
+          <div>
+            <span>商品主檔</span>
+            <strong data-scenario-value data-today="74%" data-campaign="70%" data-support="66%">74%</strong>
+            <p class="muted">補齊規格資訊與分類。</p>
+          </div>
+          <div>
+            <span>門市主檔</span>
+            <strong data-scenario-value data-today="82%" data-campaign="80%" data-support="76%">82%</strong>
+            <p class="muted">同步新門市資料與權限。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>安全稽核總覽</h2>
+            <p>追蹤使用者行為、權限異常與敏感資料存取</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">本日</button>
+            <button type="button" class="chip">本週</button>
+          </div>
+        </header>
+        <div class="data-audit">
+          <table class="sla-table compact">
+            <thead>
+              <tr>
+                <th>事件</th>
+                <th>使用者 / 單位</th>
+                <th>類型</th>
+                <th>狀態</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#AU-3105</td>
+                <td>王佩瑜｜門市</td>
+                <td>敏感資料下載</td>
+                <td><span class="status status-warning">待覆核</span></td>
+              </tr>
+              <tr>
+                <td>#AU-3112</td>
+                <td>高翔｜IT</td>
+                <td>API Token 更新</td>
+                <td><span class="status status-success">已完成</span></td>
+              </tr>
+              <tr>
+                <td>#AU-3116</td>
+                <td>黃曉蘭｜客服</td>
+                <td>權限升級申請</td>
+                <td><span class="status status-info">審核中</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <aside class="data-audit-advice">
+            <h3>稽核提醒</h3>
+            <ul class="c360-list muted">
+              <li>本週需產出週報，追蹤敏感資料存取紀錄。</li>
+              <li>注意活動高峰期間的權限新增需求。</li>
+              <li>建議將異常事件同步通知資安團隊。</li>
+            </ul>
+            <button type="button" class="btn ghost small">產出稽核報告</button>
+          </aside>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="war-room-footer">
+    <div class="footer-container">
+      <p>&copy; 2025 Clinico 科林儀器股份有限公司. 資料治理中心 Demo。</p>
+      <p class="footer-note">本畫面為戰情室模擬環境，資料僅供展示之用。</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

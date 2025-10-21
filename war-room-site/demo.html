@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科林儀器戰情室</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="war-room-body">
+  <header class="war-room-header">
+    <div class="wr-brand">
+      <span class="wr-brand-mark">CL</span>
+      <div>
+        <p class="wr-brand-title">科林儀器戰情室</p>
+        <p class="wr-brand-sub">Clinico Command Center</p>
+      </div>
+    </div>
+    <div class="wr-header-meta">
+      <div class="wr-meta-clock" data-clock>2025-10-21 14:32</div>
+      <div class="scenario-toggle" role="group" aria-label="情境切換">
+        <button type="button" class="chip active" data-scenario="today">今日營運</button>
+        <button type="button" class="chip" data-scenario="campaign">活動高峰</button>
+        <button type="button" class="chip" data-scenario="support">售後高峰</button>
+      </div>
+      <div class="wr-header-actions">
+        <a class="wr-link-pill" href="demo-customer360.html">Customer 360</a>
+        <a class="wr-link-pill" href="demo-sla.html">售後 SLA</a>
+        <a class="wr-link-pill" href="demo-pos.html">POS 即時事件</a>
+        <a class="wr-link-pill" href="demo-store.html">門市儀表板</a>
+        <a class="wr-link-pill" href="demo-exec.html">Executive Cockpit</a>
+        <a class="wr-link-pill" href="demo-data.html">資料治理</a>
+        <a class="wr-link-pill ghost" href="index.html">返回官方頁面</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="war-room-main">
+    <section class="wr-control-bar">
+      <div>
+        <h1>戰情室即時概況</h1>
+        <p data-scenario-note>當前情境：今日營運 — 門市營運穩定，聚焦 VIP 追蹤與跨售。</p>
+      </div>
+      <div class="wr-summary-cards">
+        <article>
+          <span>待辦</span>
+          <strong data-scenario-value data-today="18" data-campaign="26" data-support="34">18</strong>
+        </article>
+        <article>
+          <span>警示</span>
+          <strong data-scenario-value data-today="4" data-campaign="9" data-support="15">4</strong>
+        </article>
+        <article>
+          <span>資料延遲</span>
+          <strong data-scenario-value data-today="0.8s" data-campaign="1.4s" data-support="2.2s">0.8s</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="wr-grid wr-grid-kpi">
+      <article class="wr-card wr-kpi">
+        <header>整體營收</header>
+        <strong data-scenario-value data-today="$ 18.6M" data-campaign="$ 24.9M" data-support="$ 15.1M">$ 18.6M</strong>
+        <p class="trend up" data-scenario-trend data-today="+8.4% WoW" data-campaign="+22% WoW" data-support="-6% WoW" data-today-class="up" data-campaign-class="up" data-support-class="down">+8.4% WoW</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>交叉銷售</header>
+        <strong data-scenario-value data-today="27%" data-campaign="39%" data-support="19%">27%</strong>
+        <p class="trend up" data-scenario-trend data-today="+5pt" data-campaign="+11pt" data-support="-3pt" data-today-class="up" data-campaign-class="up" data-support-class="down">+5pt</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>SLA 達成率</header>
+        <strong data-scenario-value data-today="94%" data-campaign="91%" data-support="78%">94%</strong>
+        <p class="trend down" data-scenario-trend data-today="-1.5pt" data-campaign="-3.2pt" data-support="-8.6pt" data-today-class="down" data-campaign-class="down" data-support-class="down">-1.5pt</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>會員淨增</header>
+        <strong data-scenario-value data-today="+1,286" data-campaign="+2,340" data-support="+640">+1,286</strong>
+        <p class="trend up" data-scenario-trend data-today="+32% YoY" data-campaign="+58% YoY" data-support="+12% YoY" data-today-class="up" data-campaign-class="up" data-support-class="up">+32% YoY</p>
+      </article>
+    </section>
+
+    <section class="wr-grid wr-grid-main">
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>營收趨勢</h2>
+            <p>近 14 日線上/線下營收（單位：NTD）</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">14 日</button>
+            <button type="button" class="chip">30 日</button>
+            <button type="button" class="chip">90 日</button>
+          </div>
+        </header>
+        <div class="wr-chart-areas">
+          <div class="wr-chart-bars">
+            <div style="--value:68%" aria-hidden="true"><span>10/08</span></div>
+            <div style="--value:64%" aria-hidden="true"><span>10/09</span></div>
+            <div style="--value:82%" aria-hidden="true"><span>10/10</span></div>
+            <div style="--value:95%" aria-hidden="true"><span>10/11</span></div>
+            <div style="--value:100%" aria-hidden="true"><span>10/12</span></div>
+            <div style="--value:72%" aria-hidden="true"><span>10/13</span></div>
+            <div style="--value:66%" aria-hidden="true"><span>10/14</span></div>
+            <div style="--value:74%" aria-hidden="true"><span>10/15</span></div>
+            <div style="--value:88%" aria-hidden="true"><span>10/16</span></div>
+            <div style="--value:93%" aria-hidden="true"><span>10/17</span></div>
+            <div style="--value:70%" aria-hidden="true"><span>10/18</span></div>
+            <div style="--value:62%" aria-hidden="true"><span>10/19</span></div>
+            <div style="--value:81%" aria-hidden="true"><span>10/20</span></div>
+            <div style="--value:85%" aria-hidden="true"><span>10/21</span></div>
+          </div>
+          <aside class="wr-stats">
+            <div>
+              <span>線下營收</span>
+              <strong data-scenario-value data-today="$ 12.3M" data-campaign="$ 16.2M" data-support="$ 9.9M">$ 12.3M</strong>
+            </div>
+            <div>
+              <span>線上營收</span>
+              <strong data-scenario-value data-today="$ 6.3M" data-campaign="$ 8.7M" data-support="$ 5.2M">$ 6.3M</strong>
+            </div>
+            <div>
+              <span>O2O 轉換率</span>
+              <strong data-scenario-value data-today="34%" data-campaign="41%" data-support="27%">34%</strong>
+            </div>
+            <div>
+              <span>平均客單</span>
+              <strong data-scenario-value data-today="$ 18,600" data-campaign="$ 21,800" data-support="$ 16,200">$ 18,600</strong>
+            </div>
+          </aside>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>即時事件</h2>
+          <button type="button" class="chip ghost">查看全部</button>
+        </header>
+        <div class="event-feed compact">
+          <article>
+            <header>
+              <span class="event-type">POS</span>
+              <span class="event-time">14:28:09</span>
+            </header>
+            <p><strong>台中公益門市</strong> 成交 AVERSON A90，金額 $94,000。</p>
+            <ul class="muted">
+              <li>新會員：周庭瑄</li>
+              <li>系統狀態：資料同步完成</li>
+            </ul>
+          </article>
+          <article>
+            <header>
+              <span class="event-type">電商</span>
+              <span class="event-time">14:22:41</span>
+            </header>
+            <p><strong>睡得美商城</strong> 完成 CPAP 濾網預購 $1,480。</p>
+            <ul class="muted">
+              <li>庫存提醒：新莊倉庫 12 件</li>
+              <li>狀態：等待物流撿貨</li>
+            </ul>
+          </article>
+          <article>
+            <header>
+              <span class="event-type">SLA</span>
+              <span class="event-time">14:18:30</span>
+            </header>
+            <p><strong>南區維修中心</strong> 逾期工單 #SR-10488 需要升級。</p>
+            <ul class="muted">
+              <li>類型：睡眠呼吸器維修</li>
+              <li>自動動作：已通報技術主管</li>
+            </ul>
+          </article>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>SLA 監控</h2>
+          <button type="button" class="chip ghost">匯出</button>
+        </header>
+        <table class="sla-table compact">
+          <thead>
+            <tr>
+              <th>工單</th>
+              <th>問題</th>
+              <th>門市 / 區域</th>
+              <th>SLA</th>
+              <th>狀態</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#SR-10544</td>
+              <td>IoT 裝置連線</td>
+              <td>線上客服</td>
+              <td data-scenario-value data-today="今日 20:00" data-campaign="今日 22:00" data-support="已逾期 3 小時">今日 20:00</td>
+              <td><span class="status status-info">進行中</span></td>
+            </tr>
+            <tr>
+              <td>#SR-10521</td>
+              <td>助聽器微調</td>
+              <td>台北大安｜北區</td>
+              <td data-scenario-value data-today="今日 17:00" data-campaign="今日 18:00" data-support="已逾期 1 小時">今日 17:00</td>
+              <td><span class="status status-warning">即將逾期</span></td>
+            </tr>
+            <tr>
+              <td>#SR-10488</td>
+              <td>睡眠呼吸器維修</td>
+              <td>高雄左營｜南區</td>
+              <td data-scenario-value data-today="已逾期 8 小時" data-campaign="已逾期 5 小時" data-support="已逾期 12 小時">已逾期 8 小時</td>
+              <td><span class="status status-alert">逾期</span></td>
+            </tr>
+            <tr>
+              <td>#SR-10412</td>
+              <td>保固延展</td>
+              <td>台北站前</td>
+              <td>完成</td>
+              <td><span class="status status-success">已完成</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>門市績效</h2>
+          <button type="button" class="chip ghost">門市切換</button>
+        </header>
+        <div class="wr-store-metrics">
+          <div>
+            <span>今日營收</span>
+            <strong data-scenario-value data-today="$ 285,400" data-campaign="$ 412,600" data-support="$ 198,200">$ 285,400</strong>
+          </div>
+          <div>
+            <span>成交單數</span>
+            <strong data-scenario-value data-today="32 單" data-campaign="58 單" data-support="21 單">32 單</strong>
+          </div>
+          <div>
+            <span>新會員</span>
+            <strong data-scenario-value data-today="9" data-campaign="27" data-support="5">9</strong>
+          </div>
+          <div>
+            <span>退換貨率</span>
+            <strong data-scenario-value data-today="1.2%" data-campaign="1.6%" data-support="2.3%">1.2%</strong>
+          </div>
+        </div>
+        <ol class="toplist compact">
+          <li><strong>台北大安</strong><span>$ 96,000</span></li>
+          <li><strong>台中公益</strong><span>$ 82,500</span></li>
+          <li><strong>高雄左營</strong><span>$ 61,900</span></li>
+          <li><strong>台北站前</strong><span>$ 48,800</span></li>
+          <li><strong>新竹巨城</strong><span>$ 46,300</span></li>
+        </ol>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>商機漏斗</h2>
+          <button type="button" class="chip ghost">B2B 頻道</button>
+        </header>
+        <div class="funnel compact">
+          <div style="--value:100%">潛在需求 86 案</div>
+          <div style="--value:72%">需求確認 62 案</div>
+          <div style="--value:48%">提案比較 41 案</div>
+          <div style="--value:30%">合約談判 26 案</div>
+          <div style="--value:18%">簽約完成 15 案</div>
+        </div>
+      </article>
+
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <h2>即時警示</h2>
+          <button type="button" class="chip ghost">通知中心</button>
+        </header>
+        <ul class="exec-alerts compact">
+          <li>
+            <span class="status status-alert">Critical</span>
+            <div>
+              <strong>南區睡眠維修 SLA 未達標</strong>
+              <p class="muted">建議啟動支援機制並通知區域總監。</p>
+            </div>
+          </li>
+          <li>
+            <span class="status status-warning">Warning</span>
+            <div>
+              <strong>台中公益門市庫存不足</strong>
+              <p class="muted">SmartFit 耳模剩 6 組，低於安全值。</p>
+            </div>
+          </li>
+          <li>
+            <span class="status status-info">Info</span>
+            <div>
+              <strong>11 月線上預購活動</strong>
+              <p class="muted">需協調門市行銷同時曝光。</p>
+            </div>
+          </li>
+          <li>
+            <span class="status status-info">Info</span>
+            <div>
+              <strong>資料治理提醒</strong>
+              <p class="muted">客戶主資料重複 42 筆，等待清理。</p>
+            </div>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="war-room-footer">
+    <div class="footer-container">
+      <p>&copy; 2025 Clinico 科林儀器股份有限公司. 戰情室 Prototype 環境。</p>
+      <p class="footer-note">本系統畫面為 Demo 模擬資料，僅供展示與討論使用。</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

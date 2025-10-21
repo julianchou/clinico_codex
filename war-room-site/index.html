@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科林儀器戰情室平台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-container">
+      <div class="brand">
+        <span class="brand-mark">CL</span>
+        <span class="brand-name">科林儀器戰情室平台</span>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">切換導覽選單</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="primary-nav" class="site-nav">
+        <a href="#overview">平台使命</a>
+        <a href="#demo">互動 Demo</a>
+        <a href="demo.html" target="_blank" rel="noopener">完整 Prototype</a>
+        <a href="#value">核心價值</a>
+        <a href="#modules">關鍵模組</a>
+        <a href="#architecture">架構設計</a>
+        <a href="#roadmap">實施藍圖</a>
+        <a href="#kpi">成效指標</a>
+        <a href="#governance">治理與資安</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <div>
+          <h1 id="hero-title">串聯全事業的即時營運中樞</h1>
+          <p class="lead">
+            戰情室平台將助聽器零售、醫材代理、睡眠照護與電商數據全面整合，
+            以單一真實數據來源支援決策、優化門市體驗並提升售後服務效率。
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="demo.html" target="_blank" rel="noopener">另開完整 Demo</a>
+            <a class="btn ghost" href="#modules">查看核心模組</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="平台三大亮點">
+          <article>
+            <h2>單一真實數據來源</h2>
+            <p>串接 POS、ERP、CRM、IoT 與電商，提供即時一致的營運視圖。</p>
+          </article>
+          <article>
+            <h2>跨事業協同</h2>
+            <p>門市、客服、B2B 業務與管理層使用同一平台，快速掌握進度。</p>
+          </article>
+          <article>
+            <h2>服務數位化升級</h2>
+            <p>導入 Customer 360、SLA 監控與 BI 報表，打造主動式服務體驗。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt prototype" id="demo" aria-labelledby="demo-title">
+      <div class="container">
+        <div class="prototype-header">
+          <h2 id="demo-title">互動 Prototype Demo</h2>
+          <p class="section-intro">
+            透過四大情境展示戰情室的核心體驗。點選不同模組，即可在同一頁快速 Demo
+            客戶 360、售後 SLA、門市儀表板與管理層總覽的介面雛型。
+          </p>
+          <div class="prototype-tabs" role="tablist" aria-label="戰情室模組切換">
+            <button type="button" id="customer360-tab" class="prototype-tab active" role="tab" aria-selected="true" aria-controls="panel-customer360" data-panel="customer360">
+              Customer 360
+            </button>
+            <button type="button" id="sla-tab" class="prototype-tab" role="tab" aria-selected="false" aria-controls="panel-sla" data-panel="sla">
+              售後 SLA 監控
+            </button>
+            <button type="button" id="store-tab" class="prototype-tab" role="tab" aria-selected="false" aria-controls="panel-store" data-panel="store">
+              門市儀表板
+            </button>
+            <button type="button" id="exec-tab" class="prototype-tab" role="tab" aria-selected="false" aria-controls="panel-exec" data-panel="exec">
+              管理層總覽
+            </button>
+          </div>
+        </div>
+
+        <div class="prototype-stage">
+          <article id="panel-customer360" class="prototype-panel active" data-panel="customer360" role="tabpanel" aria-labelledby="customer360-tab">
+            <header class="panel-header">
+              <div>
+                <h3>Customer 360 Demo</h3>
+                <p>整合購買、服務與 IoT 數據，前線同仁可即時掌握最新個案狀態。</p>
+              </div>
+              <div class="panel-actions">
+                <button type="button" class="chip active">檢視概覽</button>
+                <button type="button" class="chip">建立工單</button>
+                <button type="button" class="chip">安排預約</button>
+              </div>
+            </header>
+            <div class="customer360-grid">
+              <aside class="customer-profile">
+                <h4>林怡君 <span class="tag success">VIP</span></h4>
+                <p class="profile-meta">會員編號：C-98521｜年齡 62｜台北大安門市</p>
+                <dl class="profile-stats">
+                  <div>
+                    <dt>累積消費</dt>
+                    <dd>$182,500</dd>
+                  </div>
+                  <div>
+                    <dt>最近回訪</dt>
+                    <dd>2025-09-18</dd>
+                  </div>
+                  <div>
+                    <dt>裝置狀態</dt>
+                    <dd>AVERSON A80｜配戴 6.2 小時/日</dd>
+                  </div>
+                </dl>
+                <div class="profile-actions">
+                  <button type="button" class="btn ghost small">同步 IoT 數據</button>
+                  <button type="button" class="btn primary small">建立售後工單</button>
+                </div>
+                <section>
+                  <h5>健康追蹤</h5>
+                  <ul class="bullet-list">
+                    <li>助聽器電量充足，建議 3 天後更換電池。</li>
+                    <li>睡眠裝置顯示過去 7 日平均睡眠 6.5 小時。</li>
+                    <li>AI 偵測：語音辨識清晰度提升 12%。</li>
+                  </ul>
+                </section>
+              </aside>
+              <div class="customer-timeline">
+                <div class="timeline-column">
+                  <h5>購買紀錄</h5>
+                  <ul class="timeline-list">
+                    <li>
+                      <span class="timeline-date">2025-08-05</span>
+                      <div>
+                        <strong>AVERSON A80 旗艦助聽器</strong>
+                        <p>台北大安門市｜實際金額 $89,000</p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="timeline-date">2025-06-22</span>
+                      <div>
+                        <strong>耳模與配件組合</strong>
+                        <p>線上商城｜自取｜$4,680</p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="timeline-date">2025-03-12</span>
+                      <div>
+                        <strong>睡眠呼吸監測器租賃</strong>
+                        <p>科林睡得美｜月租 $2,400</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="timeline-column">
+                  <h5>服務紀錄</h5>
+                  <ul class="timeline-list">
+                    <li>
+                      <span class="status status-success">完成</span>
+                      <div>
+                        <strong>助聽器聲學微調</strong>
+                        <p>2025-09-18｜處理人：王佩瑜 聽力師</p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="status status-warning">進行中</span>
+                      <div>
+                        <strong>睡眠裝置雲端報告</strong>
+                        <p>預計完成：2025-10-25｜責任人：客服中心</p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="status status-info">提醒</span>
+                      <div>
+                        <strong>半年回診提醒</strong>
+                        <p>預約時段：2025-11-03 14:30｜門市：台北大安</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article id="panel-sla" class="prototype-panel" data-panel="sla" role="tabpanel" aria-labelledby="sla-tab" hidden>
+            <header class="panel-header">
+              <div>
+                <h3>售後 SLA 監控 Demo</h3>
+                <p>即時掌握工單狀態、逾期風險與服務團隊負載，確保客戶體驗一致。</p>
+              </div>
+              <div class="kpi-strip">
+                <div>
+                  <span class="kpi-label">本週 SLA 達成率</span>
+                  <strong class="kpi-value accent">94%</strong>
+                </div>
+                <div>
+                  <span class="kpi-label">逾期數量</span>
+                  <strong class="kpi-value alert">3</strong>
+                </div>
+                <div>
+                  <span class="kpi-label">平均處理時間</span>
+                  <strong class="kpi-value">1.8 天</strong>
+                </div>
+              </div>
+            </header>
+            <div class="sla-board">
+              <table aria-label="售後工單清單">
+                <thead>
+                  <tr>
+                    <th>工單編號</th>
+                    <th>客戶 / 門市</th>
+                    <th>問題分類</th>
+                    <th>SLA 截止</th>
+                    <th>狀態</th>
+                    <th>負責團隊</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#SR-10521</td>
+                    <td>林怡君｜台北大安</td>
+                    <td>助聽器微調</td>
+                    <td>今天 17:00</td>
+                    <td><span class="status status-warning">即將逾期</span></td>
+                    <td>聽力師王佩瑜</td>
+                  </tr>
+                  <tr>
+                    <td>#SR-10488</td>
+                    <td>羅偉凡｜高雄左營</td>
+                    <td>睡眠呼吸器維修</td>
+                    <td>已逾期 8 小時</td>
+                    <td><span class="status status-alert">逾期</span></td>
+                    <td>睡得美維修中心</td>
+                  </tr>
+                  <tr>
+                    <td>#SR-10465</td>
+                    <td>黃曉蘭｜台中公益</td>
+                    <td>配件補寄</td>
+                    <td>明日 12:00</td>
+                    <td><span class="status status-info">進行中</span></td>
+                    <td>客服專員李映辰</td>
+                  </tr>
+                  <tr>
+                    <td>#SR-10412</td>
+                    <td>王恆宇｜台北站前</td>
+                    <td>保固延展</td>
+                    <td>完成</td>
+                    <td><span class="status status-success">已完成</span></td>
+                    <td>客服專員朱秋萍</td>
+                  </tr>
+                </tbody>
+              </table>
+              <aside>
+                <h4>逾期分析</h4>
+                <ul class="bullet-list">
+                  <li>3 件逾期工單集中於睡眠呼吸器維修，建議增派技師。</li>
+                  <li>SLA 達成率連續兩週達標，持續維持 92% 以上。</li>
+                  <li>自動通知已發送，等待客戶確認的案件占 27%。</li>
+                </ul>
+                <button type="button" class="btn primary small">匯出追蹤清單</button>
+              </aside>
+            </div>
+          </article>
+
+          <article id="panel-store" class="prototype-panel" data-panel="store" role="tabpanel" aria-labelledby="store-tab" hidden>
+            <header class="panel-header">
+              <div>
+                <h3>門市儀表板 Demo</h3>
+                <p>門市經理即時掌握本日營運、產品銷售與客流活動，快速調整現場策略。</p>
+              </div>
+              <div class="store-filter">
+                <label for="store-select" class="sr-only">選擇門市</label>
+                <select id="store-select" name="store-select">
+                  <option>台北大安門市</option>
+                  <option>台中公益門市</option>
+                  <option>高雄左營門市</option>
+                  <option>台北站前門市</option>
+                </select>
+                <button type="button" class="btn ghost small">今日公告</button>
+              </div>
+            </header>
+            <div class="store-grid">
+              <div class="store-kpis">
+                <div class="kpi-card">
+                  <span class="kpi-label">今日營收</span>
+                  <strong class="kpi-value">$ 285,400</strong>
+                  <span class="trend up">+18% vs 上週</span>
+                </div>
+                <div class="kpi-card">
+                  <span class="kpi-label">成交單數</span>
+                  <strong class="kpi-value">32</strong>
+                  <span class="trend stable">與上週持平</span>
+                </div>
+                <div class="kpi-card">
+                  <span class="kpi-label">新會員註冊</span>
+                  <strong class="kpi-value">9</strong>
+                  <span class="trend up">+3</span>
+                </div>
+                <div class="kpi-card">
+                  <span class="kpi-label">退換貨率</span>
+                  <strong class="kpi-value">1.2%</strong>
+                  <span class="trend down">-0.6%</span>
+                </div>
+              </div>
+              <div class="store-chart">
+                <h4>近 7 日營收走勢</h4>
+                <div class="bar-chart" role="img" aria-label="近 7 日營收">
+                  <div style="--value:68%" aria-hidden="true"><span>週一</span></div>
+                  <div style="--value:52%" aria-hidden="true"><span>週二</span></div>
+                  <div style="--value:74%" aria-hidden="true"><span>週三</span></div>
+                  <div style="--value:88%" aria-hidden="true"><span>週四</span></div>
+                  <div style="--value:100%" aria-hidden="true"><span>週五</span></div>
+                  <div style="--value:58%" aria-hidden="true"><span>週六</span></div>
+                  <div style="--value:46%" aria-hidden="true"><span>週日</span></div>
+                </div>
+              </div>
+              <div class="store-toplist">
+                <h4>熱銷商品 TOP5</h4>
+                <ol>
+                  <li><strong>AVERSON A80</strong><span>$ 89,000</span></li>
+                  <li><strong>ClinicAir CPAP</strong><span>$ 42,500</span></li>
+                  <li><strong>SmartFit 耳模</strong><span>$ 5,800</span></li>
+                  <li><strong>助聽器養護組</strong><span>$ 2,980</span></li>
+                  <li><strong>睡眠檢測租賃</strong><span>$ 2,400</span></li>
+                </ol>
+              </div>
+              <div class="store-insights">
+                <h4>門市洞察</h4>
+                <ul class="bullet-list">
+                  <li>週四推出的「AI 聽力體驗日」吸引 38 位新客，轉換率 21%。</li>
+                  <li>睡眠呼吸器配件詢問度高，建議追加庫存 20%。</li>
+                  <li>下午 3-5 點來店量高，安排兩位技師支援可減少等候。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article id="panel-exec" class="prototype-panel" data-panel="exec" role="tabpanel" aria-labelledby="exec-tab" hidden>
+            <header class="panel-header">
+              <div>
+                <h3>管理層總覽 Demo</h3>
+                <p>集中展現跨事業 KPI、警示與策略重點，協助高階主管即時決策。</p>
+              </div>
+              <div class="panel-actions">
+                <button type="button" class="chip active">本週視圖</button>
+                <button type="button" class="chip">月報</button>
+                <button type="button" class="chip">匯出簡報</button>
+              </div>
+            </header>
+            <div class="exec-grid">
+              <div class="exec-kpi-board">
+                <div class="exec-kpi">
+                  <span>整體營收 (vs 目標)</span>
+                  <strong>112%</strong>
+                  <p class="trend up">+8.4% WoW</p>
+                </div>
+                <div class="exec-kpi">
+                  <span>跨事業交叉銷售</span>
+                  <strong>27%</strong>
+                  <p class="trend up">+5 個百分點</p>
+                </div>
+                <div class="exec-kpi">
+                  <span>SLA 達成率</span>
+                  <strong>94%</strong>
+                  <p class="trend down">-1.5% WoW</p>
+                </div>
+                <div class="exec-kpi">
+                  <span>會員淨增量</span>
+                  <strong>+1,286</strong>
+                  <p class="trend up">年度成長 32%</p>
+                </div>
+              </div>
+              <div class="exec-alerts">
+                <h4>即時警示</h4>
+                <ul>
+                  <li>
+                    <span class="status status-alert">Critical</span>
+                    <div>
+                      <strong>南區睡眠維修 SLA 連續兩日未達標</strong>
+                      <p>建議：啟動支援機制並通知區域總監。</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="status status-warning">Warning</span>
+                    <div>
+                      <strong>台中公益門市庫存不足門檻</strong>
+                      <p>熱門商品 SmartFit 耳模剩餘 6 組 (安全值 10)。</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="status status-info">Info</span>
+                    <div>
+                      <strong>線上商城 11 月會員預購開跑</strong>
+                      <p>需協調門市行銷活動同步。</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="exec-pipeline">
+                <h4>醫材代理商機漏斗</h4>
+                <div class="funnel">
+                  <div style="--value:100%">潛在需求<br>86 案</div>
+                  <div style="--value:72%">需求確認<br>62 案</div>
+                  <div style="--value:48%">提案比較<br>41 案</div>
+                  <div style="--value:30%">合約談判<br>26 案</div>
+                  <div style="--value:18%">簽約完成<br>15 案</div>
+                </div>
+              </div>
+              <div class="exec-notes">
+                <h4>策略重點</h4>
+                <ul class="bullet-list">
+                  <li>本週完成 3 家醫院 OCT 升級案，帶動 Q4 B2B 落地率。</li>
+                  <li>智慧助聽器線上線下 O2O 轉換率達 35%，持續優化導購腳本。</li>
+                  <li>睡眠照護會員 App 即將上線 Beta，預計邀請 200 名核心客戶試用。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <h2 id="overview-title">平台使命</h2>
+        <p class="section-intro">
+          面對助聽器普及、銀髮照護與醫療科技競爭加劇，科林儀器需要跨業務的數據樞紐，掌握市場節奏並強化客戶體驗。
+          戰情室平台即為支撐科林數位轉型三年策略的核心底座。
+        </p>
+        <div class="grid three">
+          <article class="card">
+            <h3>營運即時監控</h3>
+            <p>整合線上線下銷售、庫存與服務工單，讓管理階層掌握全域 KPI 與警示。</p>
+          </article>
+          <article class="card">
+            <h3>門市數據驅動</h3>
+            <p>以 Customer 360 與門市儀表板協助前線精準服務、快速成交並即時回饋。</p>
+          </article>
+          <article class="card">
+            <h3>售後體驗升級</h3>
+            <p>導入 SLA 管控、智慧提醒與 IoT 健康數據，建立全生命週期服務模式。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="value" aria-labelledby="value-title">
+      <div class="container">
+        <h2 id="value-title">核心價值主張</h2>
+        <div class="value-grid">
+          <article class="value-card">
+            <h3>跨系統整合</h3>
+            <p>打通 POS、ERP、CRM、售後與 IoT，消除資料孤島，形成 360 度客戶視圖。</p>
+          </article>
+          <article class="value-card">
+            <h3>數據驅動決策</h3>
+            <p>建立資料倉儲與 BI 報表，支援策略會議、精準行銷與庫存最佳化。</p>
+          </article>
+          <article class="value-card">
+            <h3>流程全面數位化</h3>
+            <p>門市行動作業、電子簽署、SLA 自動監控，降低人工作業風險與成本。</p>
+          </article>
+          <article class="value-card">
+            <h3>敏捷治理與資安</h3>
+            <p>角色權限控管、API 安全機制與跨部門治理，確保合規與穩定營運。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="modules" aria-labelledby="modules-title">
+      <div class="container">
+        <h2 id="modules-title">戰情室核心模組</h2>
+        <div class="modules-grid">
+          <article class="module-card">
+            <h3>Customer 360</h3>
+            <p>整合客戶基本資料、購買紀錄、服務工單與 IoT 數據，支援門市與客服即時決策。</p>
+            <ul>
+              <li>快速搜尋與統一客戶識別</li>
+              <li>購買與服務歷程一覽</li>
+              <li>直接建立工單與預約</li>
+            </ul>
+          </article>
+          <article class="module-card">
+            <h3>POS 整合中樞</h3>
+            <p>接收門市即時交易事件與日結批次，驗證資料後寫入資料倉儲並觸發儀表板刷新。</p>
+            <ul>
+              <li>即時事件 API 與錯誤補償</li>
+              <li>產品、門市、客戶主檔關聯</li>
+              <li>自動更新 KPI 與庫存提醒</li>
+            </ul>
+          </article>
+          <article class="module-card">
+            <h3>售後服務 SLA</h3>
+            <p>標準化服務工單流程，追蹤 SLA 進度並提供預警，確保維修與保固品質。</p>
+            <ul>
+              <li>多類別 SLA 設定與套用</li>
+              <li>預警提醒與逾期升級</li>
+              <li>Dashboard 即時監控</li>
+            </ul>
+          </article>
+          <article class="module-card">
+            <h3>商機與漏斗管理</h3>
+            <p>B2B 業務記錄醫療機構商機，追蹤各階段進度並分析得單率與瓶頸。</p>
+            <ul>
+              <li>標準化銷售階段</li>
+              <li>活動與協作紀錄</li>
+              <li>自動提醒長期停滯</li>
+            </ul>
+          </article>
+          <article class="module-card">
+            <h3>門市儀表板</h3>
+            <p>門市主管與前線人員即時掌握營收、熱銷商品、客戶活動與公告。</p>
+            <ul>
+              <li>日/週/月 KPI 追蹤</li>
+              <li>Top 商品與退貨分析</li>
+              <li>互動式下鑽明細</li>
+            </ul>
+          </article>
+          <article class="module-card">
+            <h3>BI 與決策分析</h3>
+            <p>建立標準化管理報表、自助分析介面與自動派送機制，支援策略決策。</p>
+            <ul>
+              <li>月報、季報、產品排行</li>
+              <li>多維切片與匯出</li>
+              <li>自動訂閱與通知</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="architecture" aria-labelledby="architecture-title">
+      <div class="container">
+        <h2 id="architecture-title">資料與技術架構</h2>
+        <div class="architecture-layout">
+          <div class="architecture-stack">
+            <h3>資料流與整合</h3>
+            <ul>
+              <li><strong>即時事件：</strong>POS 交易、SLA 工單、IoT 裝置透過安全 API / MQTT 推送。</li>
+              <li><strong>批次 ETL：</strong>每日同步 ERP 主檔、CRM 客戶、電商訂單與日結報表。</li>
+              <li><strong>主資料管理：</strong>CRM 客戶 ID、ERP 產品 ID、門市 ID 為統一鍵值。</li>
+              <li><strong>資料倉儲：</strong>集中儲存營運數據，支援 BI 報表與即時查詢。</li>
+            </ul>
+          </div>
+          <div class="architecture-stack">
+            <h3>平台層級</h3>
+            <ul>
+              <li><strong>展示層：</strong>戰情室 Web、行動儀表板、BI 嵌入。</li>
+              <li><strong>應用層：</strong>客戶 360、SLA、商機、門市儀表板、API Gateway。</li>
+              <li><strong>資料層：</strong>事件匯流排、資料倉儲、主資料庫、報表快取。</li>
+              <li><strong>安全與治理：</strong>角色權限、審計、加密、API 金鑰管理。</li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">
+          平台採模組化設計，支援逐步上線與與現有系統並行。所有對外連線均使用 HTTPS，
+          並以 OAuth 或 API Key 驗證，確保敏感資料安全。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container">
+        <h2 id="roadmap-title">三年實施藍圖</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-year">第 1 年</div>
+            <div class="timeline-content">
+              <h3>營運數據整合與基礎建設</h3>
+              <ul>
+                <li>資料倉儲建置與 POS / ERP / CRM / 售後整合</li>
+                <li>主資料管理與 API Gateway 成立</li>
+                <li>戰情室 MVP：Customer 360、門市 KPI、SLA Dashboard</li>
+                <li>資安強化：權限控管、備援與備份策略</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">第 2 年</div>
+            <div class="timeline-content">
+              <h3>門市數位轉型與流程優化</h3>
+              <ul>
+                <li>行動 POS、電子表單與電子簽署全面上線</li>
+                <li>門市儀表板即時刷新與數位展示內容管理</li>
+                <li>SOP 重塑與全員數位技能訓練</li>
+                <li>庫存與補貨自動化提醒，提高供應鏈敏捷度</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">第 3 年</div>
+            <div class="timeline-content">
+              <h3>服務升級與數據價值創造</h3>
+              <ul>
+                <li>助聽器全生命週期管理、眼科預約追蹤、睡眠照護 App</li>
+                <li>進階 BI、自助分析與預測模型導入</li>
+                <li>精準行銷與客戶黏著度營運儀表</li>
+                <li>建立資料驅動決策文化與持續優化機制</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="kpi" aria-labelledby="kpi-title">
+      <div class="container">
+        <h2 id="kpi-title">關鍵成效指標</h2>
+        <div class="kpi-table-wrapper">
+          <table class="kpi-table">
+            <thead>
+              <tr>
+                <th>面向</th>
+                <th>指標</th>
+                <th>目標</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>資料整合</td>
+                <td>跨系統客戶對應率</td>
+                <td>&ge; 95%</td>
+              </tr>
+              <tr>
+                <td>門市營運</td>
+                <td>服務流程時間縮短</td>
+                <td>&ge; 20%</td>
+              </tr>
+              <tr>
+                <td>售後服務</td>
+                <td>SLA 達成率</td>
+                <td>&ge; 92%</td>
+              </tr>
+              <tr>
+                <td>商機管理</td>
+                <td>平均銷售週期</td>
+                <td>&le; 90 天</td>
+              </tr>
+              <tr>
+                <td>數據運用</td>
+                <td>BI 自助分析活躍人次</td>
+                <td>持續成長 30%/年</td>
+              </tr>
+              <tr>
+                <td>顧客體驗</td>
+                <td>客戶滿意度 (CSAT)</td>
+                <td>&ge; 4.5 / 5</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="governance" aria-labelledby="governance-title">
+      <div class="container">
+        <h2 id="governance-title">治理與資安框架</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>治理機制</h3>
+            <ul>
+              <li>成立跨部門 Steering Committee 定期檢視里程碑與效益。</li>
+              <li>數位經理負責平台路線圖、API 管理與版本控管。</li>
+              <li>設置數據治理工作小組，維護主資料與品質指標。</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>資安策略</h3>
+            <ul>
+              <li>依角色分層授權，關鍵操作留存審計軌跡。</li>
+              <li>所有對外 API 需採用 HTTPS + Token / OAuth 驗證。</li>
+              <li>個資與醫療資料加密儲存，定期進行滲透測試與備援演練。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta" aria-labelledby="cta-title">
+      <div class="container">
+        <h2 id="cta-title">啟動下一階段的數位轉型</h2>
+        <p>以戰情室平台為核心，加速整合、優化與創新。讓每一次客戶互動都建立在最新、最完整的數據之上。</p>
+        <a class="btn primary" href="#top">回到頁首</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>&copy; 2025 Clinico 科林儀器股份有限公司. 保留所有權利。</p>
+      <p class="footer-note">戰情室平台為科林儀器數位轉型計畫的重要組成，旨在提升營運洞察與客戶體驗。</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

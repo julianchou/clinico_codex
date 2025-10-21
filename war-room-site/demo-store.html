@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科林儀器戰情室｜門市智慧儀表板</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="war-room-body store-body">
+  <header class="war-room-header">
+    <div class="wr-brand">
+      <span class="wr-brand-mark">CL</span>
+      <div>
+        <p class="wr-brand-title">門市智慧儀表板</p>
+        <p class="wr-brand-sub">Retail Command Center</p>
+      </div>
+    </div>
+    <div class="wr-header-meta">
+      <div class="wr-meta-clock" data-clock>2025-10-21 14:32</div>
+      <div class="scenario-toggle" role="group" aria-label="情境切換">
+        <button type="button" class="chip active" data-scenario="today">今日營運</button>
+        <button type="button" class="chip" data-scenario="campaign">活動高峰</button>
+        <button type="button" class="chip" data-scenario="support">售後高峰</button>
+      </div>
+      <div class="wr-header-actions">
+        <a class="wr-link-pill" href="demo.html">戰情室總覽</a>
+        <a class="wr-link-pill" href="demo-customer360.html">Customer 360</a>
+        <a class="wr-link-pill" href="demo-pos.html">POS 即時事件</a>
+        <a class="wr-link-pill" href="demo-store.html">門市智慧儀表板</a>
+        <a class="wr-link-pill" href="demo-sla.html">售後 SLA</a>
+        <a class="wr-link-pill" href="demo-exec.html">Executive Cockpit</a>
+        <a class="wr-link-pill" href="demo-data.html">資料治理中心</a>
+        <a class="wr-link-pill ghost" href="index.html">返回官方頁面</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="war-room-main store-main">
+    <section class="wr-control-bar store-control">
+      <div>
+        <h1>台北大安門市 — Smart Store Dashboard</h1>
+        <p data-scenario-note>當前情境：今日營運 — 門市營運穩定，客流於午後上升。</p>
+      </div>
+      <div class="store-selector">
+        <label for="store-select">切換門市</label>
+        <select id="store-select" name="store-select">
+          <option>台北大安門市</option>
+          <option>台中公益門市</option>
+          <option>高雄左營門市</option>
+          <option>台北站前門市</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="store-kpi-grid">
+      <article class="wr-card store-kpi">
+        <header>今日營收</header>
+        <strong data-scenario-value data-today="$ 285,400" data-campaign="$ 412,600" data-support="$ 198,200">$ 285,400</strong>
+        <p class="trend up" data-scenario-trend data-today="+18% vs 上週" data-campaign="+42% vs 上週" data-support="-12% vs 上週" data-today-class="up" data-campaign-class="up" data-support-class="down">+18% vs 上週</p>
+      </article>
+      <article class="wr-card store-kpi">
+        <header>成交單數</header>
+        <strong data-scenario-value data-today="32" data-campaign="58" data-support="21">32</strong>
+        <p class="trend stable" data-scenario-trend data-today="與上週持平" data-campaign="+21 單" data-support="-8 單" data-today-class="stable" data-campaign-class="up" data-support-class="down">與上週持平</p>
+      </article>
+      <article class="wr-card store-kpi">
+        <header>新會員</header>
+        <strong data-scenario-value data-today="9" data-campaign="27" data-support="5">9</strong>
+        <p class="trend up" data-scenario-trend data-today="+3" data-campaign="+18" data-support="-4" data-today-class="up" data-campaign-class="up" data-support-class="down">+3</p>
+      </article>
+      <article class="wr-card store-kpi">
+        <header>退換貨率</header>
+        <strong data-scenario-value data-today="1.2%" data-campaign="1.6%" data-support="2.3%">1.2%</strong>
+        <p class="trend down" data-scenario-trend data-today="-0.6%" data-campaign="+0.4%" data-support="+0.9%" data-today-class="down" data-campaign-class="up" data-support-class="up">-0.6%</p>
+      </article>
+    </section>
+
+    <section class="store-main-grid">
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>到店客流與營收趨勢</h2>
+            <p>近 14 日客流與營收趨勢（左軸：客流、右軸：營收）</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">14 日</button>
+            <button type="button" class="chip">30 日</button>
+            <button type="button" class="chip">活動期間</button>
+          </div>
+        </header>
+        <div class="store-trend">
+          <div class="store-line-chart">
+            <div class="store-line customer" style="--value:55%"></div>
+            <div class="store-line customer" style="--value:48%"></div>
+            <div class="store-line customer" style="--value:62%"></div>
+            <div class="store-line customer" style="--value:74%"></div>
+            <div class="store-line customer" style="--value:85%"></div>
+            <div class="store-line customer" style="--value:68%"></div>
+            <div class="store-line customer" style="--value:60%"></div>
+            <div class="store-line customer" style="--value:64%"></div>
+            <div class="store-line customer" style="--value:72%"></div>
+            <div class="store-line customer" style="--value:78%"></div>
+            <div class="store-line customer" style="--value:58%"></div>
+            <div class="store-line customer" style="--value:54%"></div>
+            <div class="store-line customer" style="--value:69%"></div>
+            <div class="store-line customer" style="--value:76%"></div>
+            <div class="store-bar revenue" style="--value:68%"><span>10/08</span></div>
+            <div class="store-bar revenue" style="--value:64%"><span>10/09</span></div>
+            <div class="store-bar revenue" style="--value:82%"><span>10/10</span></div>
+            <div class="store-bar revenue" style="--value:95%"><span>10/11</span></div>
+            <div class="store-bar revenue" style="--value:100%"><span>10/12</span></div>
+            <div class="store-bar revenue" style="--value:72%"><span>10/13</span></div>
+            <div class="store-bar revenue" style="--value:66%"><span>10/14</span></div>
+            <div class="store-bar revenue" style="--value:74%"><span>10/15</span></div>
+            <div class="store-bar revenue" style="--value:88%"><span>10/16</span></div>
+            <div class="store-bar revenue" style="--value:93%"><span>10/17</span></div>
+            <div class="store-bar revenue" style="--value:70%"><span>10/18</span></div>
+            <div class="store-bar revenue" style="--value:62%"><span>10/19</span></div>
+            <div class="store-bar revenue" style="--value:81%"><span>10/20</span></div>
+            <div class="store-bar revenue" style="--value:85%"><span>10/21</span></div>
+          </div>
+          <aside class="store-metrics">
+            <div>
+              <span>今日客流</span>
+              <strong data-scenario-value data-today="238 人" data-campaign="362 人" data-support="198 人">238 人</strong>
+            </div>
+            <div>
+              <span>進店轉換率</span>
+              <strong data-scenario-value data-today="36%" data-campaign="44%" data-support="28%">36%</strong>
+            </div>
+            <div>
+              <span>平均停留時間</span>
+              <strong data-scenario-value data-today="28 分" data-campaign="34 分" data-support="24 分">28 分</strong>
+            </div>
+            <div>
+              <span>最佳時段</span>
+              <strong data-scenario-value data-today="15:00-17:00" data-campaign="13:00-16:00" data-support="14:00-16:00">15:00-17:00</strong>
+            </div>
+          </aside>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>門市策略建議</h2>
+          <button type="button" class="chip ghost">查看行動列表</button>
+        </header>
+        <ul class="c360-list" data-scenario-block="today">
+          <li>午後客流上升，建議增派一位聽力師於 14:00-18:00。</li>
+          <li>助聽器旗艦款詢問度高，可加設體驗示範。</li>
+          <li>提醒主動邀約 VIP 回訪，提升客製化服務。</li>
+        </ul>
+        <ul class="c360-list" data-scenario-block="campaign" hidden>
+          <li>排班模擬顯示活動期間需求增加，建議臨時櫃位。</li>
+          <li>配合 POS 高峰，安排快速結帳與預約補位。</li>
+          <li>同時推動線上預購，引導客戶提前鎖定方案。</li>
+        </ul>
+        <ul class="c360-list" data-scenario-block="support" hidden>
+          <li>售後高峰期，預留維修受理區與備用品。</li>
+          <li>即時同步客服資訊，避免重複回應。</li>
+          <li>提供等待顧客實用指引與 FAQ 看板。</li>
+        </ul>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>排班模擬器</h2>
+          <button type="button" class="chip ghost">開啟排班</button>
+        </header>
+        <div class="store-staffing">
+          <div>
+            <span>今日班表覆蓋率</span>
+            <strong data-scenario-value data-today="96%" data-campaign="88%" data-support="82%">96%</strong>
+          </div>
+          <div>
+            <span>人力缺口</span>
+            <strong data-scenario-value data-today="0" data-campaign="2" data-support="3">0</strong>
+          </div>
+          <div>
+            <span>臨時支援建議</span>
+            <strong data-scenario-value data-today="不需支援" data-campaign="建議 2 人" data-support="建議 3 人">不需支援</strong>
+          </div>
+        </div>
+        <ul class="c360-list muted">
+          <li>活動高峰期間可啟動臨時櫃位排班模板。</li>
+          <li>售後高峰建議調整客服與維修支援班次。</li>
+        </ul>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>Top 商品與退貨分析</h2>
+          <button type="button" class="chip ghost">查看補貨清單</button>
+        </header>
+        <ol class="toplist compact">
+          <li><strong>AVERSON A90</strong><span>$ 94,000</span></li>
+          <li><strong>ClinicAir CPAP</strong><span>$ 42,500</span></li>
+          <li><strong>SmartFit 耳模</strong><span>$ 5,800</span></li>
+          <li><strong>助聽器養護組</strong><span>$ 2,980</span></li>
+          <li><strong>睡眠檢測租賃</strong><span>$ 2,400</span></li>
+        </ol>
+        <p class="muted">退貨率 <span data-scenario-value data-today="1.2%" data-campaign="1.6%" data-support="2.3%">1.2%</span>，主要原因：尺寸不合、設備訓練不足。</p>
+      </article>
+
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>在店互動紀錄</h2>
+            <p>同步回傳顧客在店體驗與學習成果</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">本日</button>
+            <button type="button" class="chip">本週</button>
+          </div>
+        </header>
+        <div class="store-interactions">
+          <article>
+            <header>
+              <span class="status status-info">體驗</span>
+              <strong>AI 聽力體驗日</strong>
+            </header>
+            <p class="muted">15 位新客完成體驗，7 位預約進階檢測。</p>
+          </article>
+          <article>
+            <header>
+              <span class="status status-success">服務</span>
+              <strong>助聽器調整回訪</strong>
+            </header>
+            <p class="muted">3 位 VIP 完成聲學微調，滿意度 4.8/5。</p>
+          </article>
+          <article>
+            <header>
+              <span class="status status-warning">提醒</span>
+              <strong>睡眠照護教育</strong>
+            </header>
+            <p class="muted">需要補強睡眠 APP 教學，避免售後問題。</p>
+          </article>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>情境話術中心</h2>
+          <button type="button" class="chip ghost">開啟話術庫</button>
+        </header>
+        <ul class="store-scripts">
+          <li>
+            <strong>旗艦助聽器導購</strong>
+            <p class="muted">介紹 AI 調音特色、實際案例與升級方案。</p>
+          </li>
+          <li>
+            <strong>睡眠照護轉換</strong>
+            <p class="muted">說明租賃方案差異、案例故事與家庭照護指引。</p>
+          </li>
+          <li>
+            <strong>售後關懷話術</strong>
+            <p class="muted">提供維修進度、保養提醒與延長保固說明。</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="war-room-footer">
+    <div class="footer-container">
+      <p>&copy; 2025 Clinico 科林儀器股份有限公司. 門市智慧儀表板 Demo。</p>
+      <p class="footer-note">本畫面為戰情室模擬環境，資料僅供展示之用。</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

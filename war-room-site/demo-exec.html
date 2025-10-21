@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科林儀器戰情室｜Executive Cockpit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="war-room-body exec-body">
+  <header class="war-room-header">
+    <div class="wr-brand">
+      <span class="wr-brand-mark">CL</span>
+      <div>
+        <p class="wr-brand-title">Executive Cockpit</p>
+        <p class="wr-brand-sub">Enterprise Command &amp; Insights</p>
+      </div>
+    </div>
+    <div class="wr-header-meta">
+      <div class="wr-meta-clock" data-clock>2025-10-21 14:32</div>
+      <div class="scenario-toggle" role="group" aria-label="情境切換">
+        <button type="button" class="chip active" data-scenario="today">今日營運</button>
+        <button type="button" class="chip" data-scenario="campaign">活動高峰</button>
+        <button type="button" class="chip" data-scenario="support">售後高峰</button>
+      </div>
+      <div class="wr-header-actions">
+        <a class="wr-link-pill" href="demo.html">戰情室總覽</a>
+        <a class="wr-link-pill" href="demo-customer360.html">Customer 360</a>
+        <a class="wr-link-pill" href="demo-pos.html">POS 即時事件</a>
+        <a class="wr-link-pill" href="demo-store.html">門市智慧儀表板</a>
+        <a class="wr-link-pill" href="demo-sla.html">售後 SLA</a>
+        <a class="wr-link-pill" href="demo-exec.html">Executive Cockpit</a>
+        <a class="wr-link-pill" href="demo-data.html">資料治理中心</a>
+        <a class="wr-link-pill ghost" href="index.html">返回官方頁面</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="war-room-main exec-main">
+    <section class="wr-control-bar">
+      <div>
+        <h1>企業營運總覽 — Executive Cockpit</h1>
+        <p data-scenario-note>當前情境：今日營運 — 整體營收達成 112%，SLA 表現穩定。</p>
+      </div>
+      <div class="wr-summary-cards">
+        <article>
+          <span>待決策</span>
+          <strong data-scenario-value data-today="5" data-campaign="8" data-support="11">5</strong>
+        </article>
+        <article>
+          <span>即時警示</span>
+          <strong data-scenario-value data-today="4" data-campaign="9" data-support="15">4</strong>
+        </article>
+        <article>
+          <span>跨部門專案</span>
+          <strong data-scenario-value data-today="7" data-campaign="9" data-support="10">7</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="exec-kpi-grid">
+      <article class="wr-card wr-kpi">
+        <header>整體營收 (vs 目標)</header>
+        <strong data-scenario-value data-today="112%" data-campaign="138%" data-support="96%">112%</strong>
+        <p class="trend up" data-scenario-trend data-today="+8.4% WoW" data-campaign="+22% WoW" data-support="-6% WoW" data-today-class="up" data-campaign-class="up" data-support-class="down">+8.4% WoW</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>交叉銷售</header>
+        <strong data-scenario-value data-today="27%" data-campaign="39%" data-support="19%">27%</strong>
+        <p class="trend up" data-scenario-trend data-today="+5pt" data-campaign="+11pt" data-support="-3pt" data-today-class="up" data-campaign-class="up" data-support-class="down">+5pt</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>SLA 達成率</header>
+        <strong data-scenario-value data-today="94%" data-campaign="91%" data-support="78%">94%</strong>
+        <p class="trend down" data-scenario-trend data-today="-1.5pt" data-campaign="-3.2pt" data-support="-8.6pt" data-today-class="down" data-campaign-class="down" data-support-class="down">-1.5pt</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>會員淨增</header>
+        <strong data-scenario-value data-today="+1,286" data-campaign="+2,340" data-support="+640">+1,286</strong>
+        <p class="trend up" data-scenario-trend data-today="+32% YoY" data-campaign="+58% YoY" data-support="+12% YoY" data-today-class="up" data-campaign-class="up" data-support-class="up">+32% YoY</p>
+      </article>
+    </section>
+
+    <section class="exec-grid">
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>企業營收與渠道貢獻</h2>
+            <p>近 12 週營收走勢 (百萬元) 與渠道佔比</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">12 週</button>
+            <button type="button" class="chip">季度</button>
+            <button type="button" class="chip">年度</button>
+          </div>
+        </header>
+        <div class="exec-revenue">
+          <div class="exec-revenue-chart">
+            <div class="exec-revenue-bars">
+              <div style="--value:68%"><span>W01</span></div>
+              <div style="--value:70%"><span>W02</span></div>
+              <div style="--value:75%"><span>W03</span></div>
+              <div style="--value:82%"><span>W04</span></div>
+              <div style="--value:88%"><span>W05</span></div>
+              <div style="--value:86%"><span>W06</span></div>
+              <div style="--value:90%"><span>W07</span></div>
+              <div style="--value:100%"><span>W08</span></div>
+              <div style="--value:96%"><span>W09</span></div>
+              <div style="--value:92%"><span>W10</span></div>
+              <div style="--value:95%"><span>W11</span></div>
+              <div style="--value:98%"><span>W12</span></div>
+            </div>
+            <div class="exec-channel-split">
+              <div>
+                <span>門市</span>
+                <strong data-scenario-value data-today="58%" data-campaign="52%" data-support="61%">58%</strong>
+              </div>
+              <div>
+                <span>電商</span>
+                <strong data-scenario-value data-today="24%" data-campaign="32%" data-support="22%">24%</strong>
+              </div>
+              <div>
+                <span>醫材 B2B</span>
+                <strong data-scenario-value data-today="18%" data-campaign="16%" data-support="17%">18%</strong>
+              </div>
+            </div>
+          </div>
+          <aside class="exec-revenue-metrics">
+            <div>
+              <span>營收年增</span>
+              <strong data-scenario-value data-today="+16%" data-campaign="+24%" data-support="+9%">+16%</strong>
+            </div>
+            <div>
+              <span>毛利率</span>
+              <strong data-scenario-value data-today="42%" data-campaign="39%" data-support="41%">42%</strong>
+            </div>
+            <div>
+              <span>活動 ROI</span>
+              <strong data-scenario-value data-today="182%" data-campaign="236%" data-support="148%">182%</strong>
+            </div>
+            <div>
+              <span>預算執行</span>
+              <strong data-scenario-value data-today="86%" data-campaign="94%" data-support="78%">86%</strong>
+            </div>
+          </aside>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>即時警示</h2>
+          <button type="button" class="chip ghost">通知中心</button>
+        </header>
+        <ul class="exec-alerts compact">
+          <li>
+            <span class="status status-alert">Critical</span>
+            <div>
+              <strong>南區睡眠維修 SLA 未達標</strong>
+              <p class="muted">建議：啟動支援流程並通報區域總監。</p>
+            </div>
+          </li>
+          <li>
+            <span class="status status-warning">Warning</span>
+            <div>
+              <strong>台中公益門市庫存不足</strong>
+              <p class="muted">SmartFit 耳模剩 6 組，需緊急調撥。</p>
+            </div>
+          </li>
+          <li>
+            <span class="status status-info">Info</span>
+            <div>
+              <strong>11 月線上預購活動</strong>
+              <p class="muted">需與門市協同宣傳，確認資源配置。</p>
+            </div>
+          </li>
+        </ul>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>策略行動</h2>
+          <button type="button" class="chip ghost">管理專案</button>
+        </header>
+        <ul class="exec-actions">
+          <li>
+            <strong>AI 聽力旗艦體驗擴張</strong>
+            <p class="muted">進度 45%｜責任單位：門市 / 數位｜預計 2025-11 完成</p>
+          </li>
+          <li>
+            <strong>睡眠照護會員 App 上線</strong>
+            <p class="muted">進度 62%｜責任單位：產品 / IT｜Beta 測試中</p>
+          </li>
+          <li>
+            <strong>南區售後品質計畫</strong>
+            <p class="muted">進度 38%｜責任單位：售後服務｜需增派技師</p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>風險雷達</h2>
+          <button type="button" class="chip ghost">檢視風險庫</button>
+        </header>
+        <div class="exec-risk-grid">
+          <div>
+            <span>營收風險</span>
+            <strong data-scenario-value data-today="低" data-campaign="中" data-support="中">低</strong>
+            <p class="muted">活動表現良好，守住本季目標。</p>
+          </div>
+          <div>
+            <span>供應風險</span>
+            <strong data-scenario-value data-today="中" data-campaign="中" data-support="高">中</strong>
+            <p class="muted">助聽器零件到貨略有延遲。</p>
+          </div>
+          <div>
+            <span>顧客滿意度</span>
+            <strong data-scenario-value data-today="高" data-campaign="高" data-support="中">高</strong>
+            <p class="muted">需注意售後高峰影響。</p>
+          </div>
+          <div>
+            <span>資料治理</span>
+            <strong data-scenario-value data-today="中" data-campaign="中" data-support="中">中</strong>
+            <p class="muted">主資料重複清理進行中。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>情境模擬</h2>
+            <p>調整假設參數，預估營運指標變化</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">基準</button>
+            <button type="button" class="chip">最佳</button>
+            <button type="button" class="chip">風險</button>
+          </div>
+        </header>
+        <div class="exec-scenario">
+          <div class="exec-scenario-inputs">
+            <label>營收成長假設
+              <input type="range" min="90" max="120" value="105">
+              <span>105%</span>
+            </label>
+            <label>交叉銷售假設
+              <input type="range" min="10" max="40" value="28">
+              <span>28%</span>
+            </label>
+            <label>SLA 達成率
+              <input type="range" min="70" max="98" value="92">
+              <span>92%</span>
+            </label>
+          </div>
+          <div class="exec-scenario-results">
+            <div>
+              <span>預估營收</span>
+              <strong data-scenario-value data-today="$ 26.8M" data-campaign="$ 31.5M" data-support="$ 22.2M">$ 26.8M</strong>
+            </div>
+            <div>
+              <span>預估毛利</span>
+              <strong data-scenario-value data-today="$ 11.3M" data-campaign="$ 13.4M" data-support="$ 9.0M">$ 11.3M</strong>
+            </div>
+            <div>
+              <span>預估 NPS</span>
+              <strong data-scenario-value data-today="+0.8" data-campaign="+1.2" data-support="-0.6">+0.8</strong>
+            </div>
+            <div>
+              <span>重點提醒</span>
+              <p class="muted">維持售後人力充足可避免 NPS 下滑。</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>快速簡報匯出</h2>
+          <button type="button" class="chip ghost">產出 PPT</button>
+        </header>
+        <ul class="exec-briefing">
+          <li>
+            <strong>營收達成報告</strong>
+            <p class="muted">自動納入最新 KPI、管道拆解與 AI 建議。</p>
+          </li>
+          <li>
+            <strong>區域營運分析</strong>
+            <p class="muted">輸出各區營收、庫存與售後指標。</p>
+          </li>
+          <li>
+            <strong>專案進度摘要</strong>
+            <p class="muted">整合跨部門專案進度與資源需求。</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="war-room-footer">
+    <div class="footer-container">
+      <p>&copy; 2025 Clinico 科林儀器股份有限公司. Executive Cockpit Demo。</p>
+      <p class="footer-note">本畫面為戰情室模擬環境，資料僅供展示之用。</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

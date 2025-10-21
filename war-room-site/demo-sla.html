@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科林儀器戰情室｜售後 SLA 控制塔</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="war-room-body sla-body">
+  <header class="war-room-header">
+    <div class="wr-brand">
+      <span class="wr-brand-mark">CL</span>
+      <div>
+        <p class="wr-brand-title">售後 SLA 控制塔</p>
+        <p class="wr-brand-sub">After-Sales Service Command</p>
+      </div>
+    </div>
+    <div class="wr-header-meta">
+      <div class="wr-meta-clock" data-clock>2025-10-21 14:32</div>
+      <div class="scenario-toggle" role="group" aria-label="情境切換">
+        <button type="button" class="chip active" data-scenario="today">今日營運</button>
+        <button type="button" class="chip" data-scenario="campaign">活動高峰</button>
+        <button type="button" class="chip" data-scenario="support">售後高峰</button>
+      </div>
+      <div class="wr-header-actions">
+        <a class="wr-link-pill" href="demo.html">戰情室總覽</a>
+        <a class="wr-link-pill" href="demo-customer360.html">Customer 360</a>
+        <a class="wr-link-pill" href="demo-pos.html">POS 即時事件</a>
+        <a class="wr-link-pill" href="demo-store.html">門市智慧儀表板</a>
+        <a class="wr-link-pill" href="demo-sla.html">售後 SLA</a>
+        <a class="wr-link-pill" href="demo-exec.html">Executive Cockpit</a>
+        <a class="wr-link-pill" href="demo-data.html">資料治理中心</a>
+        <a class="wr-link-pill ghost" href="index.html">返回官方頁面</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="war-room-main sla-main">
+    <section class="wr-control-bar">
+      <div>
+        <h1>售後服務即時狀態</h1>
+        <p data-scenario-note>當前情境：今日營運 — 工單在 SLA 範圍內穩定處理。</p>
+      </div>
+      <div class="wr-summary-cards">
+        <article>
+          <span>新工單</span>
+          <strong data-scenario-value data-today="32" data-campaign="58" data-support="96">32</strong>
+        </article>
+        <article>
+          <span>待處理</span>
+          <strong data-scenario-value data-today="18" data-campaign="27" data-support="43">18</strong>
+        </article>
+        <article>
+          <span>逾期</span>
+          <strong data-scenario-value data-today="3" data-campaign="7" data-support="19">3</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="wr-grid sla-kpi-grid">
+      <article class="wr-card wr-kpi">
+        <header>總體 SLA 達成率</header>
+        <strong data-scenario-value data-today="94%" data-campaign="91%" data-support="78%">94%</strong>
+        <p class="trend down" data-scenario-trend data-today="-1.5pt" data-campaign="-3.2pt" data-support="-8.6pt" data-today-class="down" data-campaign-class="down" data-support-class="down">-1.5pt</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>平均處理時間</header>
+        <strong data-scenario-value data-today="1.8 天" data-campaign="2.1 天" data-support="3.4 天">1.8 天</strong>
+        <p class="trend" data-scenario-trend data-today="-0.2 天" data-campaign="+0.4 天" data-support="+1.1 天" data-today-class="down" data-campaign-class="up" data-support-class="up">-0.2 天</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>首回應達成率</header>
+        <strong data-scenario-value data-today="96%" data-campaign="93%" data-support="81%">96%</strong>
+        <p class="trend up" data-scenario-trend data-today="+2pt" data-campaign="-1pt" data-support="-9pt" data-today-class="up" data-campaign-class="down" data-support-class="down">+2pt</p>
+      </article>
+      <article class="wr-card wr-kpi">
+        <header>客訴量</header>
+        <strong data-scenario-value data-today="5" data-campaign="11" data-support="27">5</strong>
+        <p class="trend down" data-scenario-trend data-today="-31%" data-campaign="+14%" data-support="+58%" data-today-class="down" data-campaign-class="up" data-support-class="up">-31%</p>
+      </article>
+    </section>
+
+    <section class="wr-grid sla-main-grid">
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>SLA 趨勢與預測</h2>
+            <p>近 30 日 SLA 達成率與 AI 預測</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">30 日</button>
+            <button type="button" class="chip">90 日</button>
+            <button type="button" class="chip">年度</button>
+          </div>
+        </header>
+        <div class="sla-trend">
+          <div class="sla-line-chart">
+            <div style="--value:92%"></div>
+            <div style="--value:94%"></div>
+            <div style="--value:95%"></div>
+            <div style="--value:93%"></div>
+            <div style="--value:91%"></div>
+            <div style="--value:90%"></div>
+            <div style="--value:92%"></div>
+            <div style="--value:94%"></div>
+            <div style="--value:95%"></div>
+            <div style="--value:96%"></div>
+            <div style="--value:93%"></div>
+            <div style="--value:92%"></div>
+            <div style="--value:94%"></div>
+            <div style="--value:95%"></div>
+            <div style="--value:94%"></div>
+            <div style="--value:93%"></div>
+            <div style="--value:92%"></div>
+            <div style="--value:91%"></div>
+            <div style="--value:89%"></div>
+            <div style="--value:90%"></div>
+            <div style="--value:92%"></div>
+            <div style="--value:93%"></div>
+            <div style="--value:94%"></div>
+            <div style="--value:95%"></div>
+            <div style="--value:94%"></div>
+            <div style="--value:93%"></div>
+            <div style="--value:92%"></div>
+            <div class="sla-forecast" style="--value:91%"></div>
+            <div class="sla-forecast" style="--value:92%"></div>
+            <div class="sla-forecast" style="--value:93%"></div>
+          </div>
+          <aside class="sla-trend-stats">
+            <div>
+              <span>AI 預測下週</span>
+              <strong data-scenario-value data-today="92.3%" data-campaign="90.2%" data-support="84.1%">92.3%</strong>
+            </div>
+            <div>
+              <span>高風險區域</span>
+              <strong data-scenario-value data-today="南區" data-campaign="中區" data-support="全區">南區</strong>
+            </div>
+            <div>
+              <span>主要原因</span>
+              <strong>維修件交期延宕</strong>
+            </div>
+            <div>
+              <span>建議行動</span>
+              <strong>增派支援 / 加速零件調撥</strong>
+            </div>
+          </aside>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>工單警示清單</h2>
+          <button type="button" class="chip ghost">匯出追蹤</button>
+        </header>
+        <table class="sla-table compact">
+          <thead>
+            <tr>
+              <th>工單</th>
+              <th>類別</th>
+              <th>門市 / 區域</th>
+              <th>SLA</th>
+              <th>狀態</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#SR-10544</td>
+              <td>IoT 連線</td>
+              <td>線上客服</td>
+              <td data-scenario-value data-today="今日 20:00" data-campaign="今日 22:00" data-support="已逾期 3 小時">今日 20:00</td>
+              <td><span class="status status-info">進行中</span></td>
+            </tr>
+            <tr>
+              <td>#SR-10521</td>
+              <td>助聽器調整</td>
+              <td>台北大安｜北區</td>
+              <td data-scenario-value data-today="今日 17:00" data-campaign="今日 18:00" data-support="已逾期 1 小時">今日 17:00</td>
+              <td><span class="status status-warning">即將逾期</span></td>
+            </tr>
+            <tr>
+              <td>#SR-10488</td>
+              <td>睡眠器維修</td>
+              <td>高雄左營｜南區</td>
+              <td data-scenario-value data-today="已逾期 8 小時" data-campaign="已逾期 5 小時" data-support="已逾期 12 小時">已逾期 8 小時</td>
+              <td><span class="status status-alert">逾期</span></td>
+            </tr>
+            <tr>
+              <td>#SR-10460</td>
+              <td>配件補寄</td>
+              <td>台中公益｜中區</td>
+              <td data-scenario-value data-today="明日 12:00" data-campaign="今日 23:00" data-support="已逾期 4 小時">明日 12:00</td>
+              <td><span class="status status-warning">即將逾期</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>自動化任務監控</h2>
+          <button type="button" class="chip ghost">查看流程</button>
+        </header>
+        <ul class="sla-automation">
+          <li>
+            <div class="sla-automation-step">
+              <span class="status status-info">觸發</span>
+              <div>
+                <strong>逾期預警</strong>
+                <p>比對 SLA 截止時間，提前 4 小時通知責任人。</p>
+              </div>
+            </div>
+            <p class="muted">執行次數：<span data-scenario-value data-today="18" data-campaign="32" data-support="46">18</span></p>
+          </li>
+          <li>
+            <div class="sla-automation-step">
+              <span class="status status-success">通知</span>
+              <div>
+                <strong>跨區支援</strong>
+                <p>逾期案件達 5 件時自動建立支援任務。</p>
+              </div>
+            </div>
+            <p class="muted">執行次數：<span data-scenario-value data-today="3" data-campaign="7" data-support="12">3</span></p>
+          </li>
+          <li>
+            <div class="sla-automation-step">
+              <span class="status status-info">後續</span>
+              <div>
+                <strong>客戶關懷</strong>
+                <p>逾期完成後自動寄送關懷與折扣券。</p>
+              </div>
+            </div>
+            <p class="muted">執行次數：<span data-scenario-value data-today="5" data-campaign="9" data-support="16">5</span></p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="wr-card wr-span-2">
+        <header class="wr-card-header">
+          <div>
+            <h2>區域 / 產品 SLA 熱力圖</h2>
+            <p>檢視地區與產品別的 SLA 表現</p>
+          </div>
+          <div class="wr-card-actions">
+            <button type="button" class="chip active">區域</button>
+            <button type="button" class="chip">產品</button>
+            <button type="button" class="chip">管道</button>
+          </div>
+        </header>
+        <div class="sla-heatmap">
+          <div class="sla-heatmap-grid">
+            <div data-scenario-value data-today="97" data-campaign="95" data-support="88">北區</div>
+            <div data-scenario-value data-today="93" data-campaign="89" data-support="74">中區</div>
+            <div data-scenario-value data-today="90" data-campaign="86" data-support="68">南區</div>
+            <div data-scenario-value data-today="95" data-campaign="92" data-support="81">東區</div>
+            <div data-scenario-value data-today="92" data-campaign="88" data-support="75">線上</div>
+          </div>
+          <aside class="sla-heatmap-legend">
+            <span>達成率 (%)</span>
+            <div class="legend-scale">
+              <span>60</span>
+              <div></div>
+              <span>100</span>
+            </div>
+            <p class="muted">顏色越深代表 SLA 達成率越高；可點擊單一區域深入查看工單。</p>
+          </aside>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>人力負載即時狀態</h2>
+          <button type="button" class="chip ghost">排班支援</button>
+        </header>
+        <div class="sla-workload">
+          <div>
+            <span>客服中心</span>
+            <strong data-scenario-value data-today="負載 68%" data-campaign="負載 89%" data-support="負載 102%">負載 68%</strong>
+            <p class="muted">可用人力：<span data-scenario-value data-today="24 人" data-campaign="22 人" data-support="28 人">24 人</span></p>
+          </div>
+          <div>
+            <span>維修中心</span>
+            <strong data-scenario-value data-today="負載 72%" data-campaign="負載 95%" data-support="負載 118%">負載 72%</strong>
+            <p class="muted">可用人力：<span data-scenario-value data-today="18 人" data-campaign="16 人" data-support="21 人">18 人</span></p>
+          </div>
+          <div>
+            <span>門市支援</span>
+            <strong data-scenario-value data-today="負載 54%" data-campaign="負載 76%" data-support="負載 94%">負載 54%</strong>
+            <p class="muted">可用人力：<span data-scenario-value data-today="12 人" data-campaign="14 人" data-support="17 人">12 人</span></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="wr-card">
+        <header class="wr-card-header">
+          <h2>知識庫使用狀態</h2>
+          <button type="button" class="chip ghost">開啟知識庫</button>
+        </header>
+        <ul class="sla-knowledge">
+          <li>
+            <strong>助聽器維修 SOP 更新</strong>
+            <p class="muted">閱讀量 <span data-scenario-value data-today="54" data-campaign="78" data-support="112">54</span>｜最後更新 2025-10-18</p>
+          </li>
+          <li>
+            <strong>睡眠呼吸器常見問題</strong>
+            <p class="muted">閱讀量 <span data-scenario-value data-today="31" data-campaign="45" data-support="86">31</span>｜最後更新 2025-10-16</p>
+          </li>
+          <li>
+            <strong>IoT 配對故障排除指南</strong>
+            <p class="muted">閱讀量 <span data-scenario-value data-today="18" data-campaign="24" data-support="58">18</span>｜最後更新 2025-10-12</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="war-room-footer">
+    <div class="footer-container">
+      <p>&copy; 2025 Clinico 科林儀器股份有限公司. 售後 SLA 控制塔 Demo。</p>
+      <p class="footer-note">本畫面為戰情室模擬環境，資料僅供展示之用。</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

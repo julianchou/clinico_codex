@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科林儀器戰情室｜Customer 360</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="war-room-body c360-body">
+  <header class="war-room-header">
+    <div class="wr-brand">
+      <span class="wr-brand-mark">CL</span>
+      <div>
+        <p class="wr-brand-title">Customer 360</p>
+        <p class="wr-brand-sub">Clinico Command Center</p>
+      </div>
+    </div>
+    <div class="wr-header-meta">
+      <div class="wr-meta-clock" data-clock>2025-10-21 14:32</div>
+      <div class="scenario-toggle" role="group" aria-label="情境切換">
+        <button type="button" class="chip active" data-scenario="today">今日營運</button>
+        <button type="button" class="chip" data-scenario="campaign">活動高峰</button>
+        <button type="button" class="chip" data-scenario="support">售後高峰</button>
+      </div>
+      <div class="wr-header-actions">
+        <a class="wr-link-pill" href="demo.html">戰情室總覽</a>
+        <a class="wr-link-pill" href="demo-customer360.html">Customer 360</a>
+        <a class="wr-link-pill" href="demo-pos.html">POS 即時事件</a>
+        <a class="wr-link-pill" href="demo-store.html">門市智慧儀表板</a>
+        <a class="wr-link-pill" href="demo-sla.html">售後 SLA</a>
+        <a class="wr-link-pill" href="demo-exec.html">Executive Cockpit</a>
+        <a class="wr-link-pill" href="demo-data.html">資料治理中心</a>
+        <a class="wr-link-pill ghost" href="index.html">返回官方頁面</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="war-room-main c360-main">
+    <section class="c360-search">
+      <div class="c360-search-bar">
+        <input type="text" placeholder="搜尋客戶姓名、電話或會員編號">
+        <button type="button">搜尋</button>
+      </div>
+      <div class="c360-search-tags">
+        <span>近期造訪：</span>
+        <button type="button" class="c360-tag">張雅婷</button>
+        <button type="button" class="c360-tag">羅偉凡</button>
+        <button type="button" class="c360-tag">江宥霖</button>
+      </div>
+    </section>
+
+    <section class="wr-control-bar c360-overview">
+      <div>
+        <h1>林怡君 — Customer 360 概況</h1>
+        <p data-scenario-note>當前情境：今日營運 — 門市營運穩定，聚焦 VIP 追蹤與跨售。</p>
+      </div>
+      <div class="wr-summary-cards">
+        <article>
+          <span>開放工單</span>
+          <strong data-scenario-value data-today="2" data-campaign="4" data-support="7">2</strong>
+        </article>
+        <article>
+          <span>待回訪</span>
+          <strong data-scenario-value data-today="1" data-campaign="3" data-support="5">1</strong>
+        </article>
+        <article>
+          <span>滿意度</span>
+          <strong data-scenario-value data-today="4.7★" data-campaign="4.5★" data-support="4.1★">4.7★</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="c360-layout">
+      <aside class="c360-profile">
+        <div class="c360-avatar">LY</div>
+        <h2>林怡君 <span class="tag success">VIP</span></h2>
+        <p class="c360-profile-meta">會員編號 C-98521｜62 歲｜台北大安門市</p>
+        <dl class="c360-profile-stats">
+          <div>
+            <dt>累積消費</dt>
+            <dd data-scenario-value data-today="$ 182,500" data-campaign="$ 194,200" data-support="$ 182,500">$ 182,500</dd>
+          </div>
+          <div>
+            <dt>最近來店</dt>
+            <dd data-scenario-value data-today="2025-09-18" data-campaign="2025-10-11" data-support="2025-10-02">2025-09-18</dd>
+          </div>
+          <div>
+            <dt>IoT 平均配戴</dt>
+            <dd data-scenario-value data-today="6.2 小時/日" data-campaign="5.8 小時/日" data-support="4.1 小時/日">6.2 小時/日</dd>
+          </div>
+        </dl>
+        <div class="c360-insights">
+          <h3>AI 建議</h3>
+          <ul class="c360-list" data-scenario-block="today">
+            <li>安排 10/25 前半年回診，對應高頻使用族群。</li>
+            <li>推播睡眠照護 App Beta 試用邀請，提升 IoT 黏著。</li>
+            <li>推薦助聽器養護組套裝，預估轉換 37%。</li>
+          </ul>
+          <ul class="c360-list" data-scenario-block="campaign" hidden>
+            <li>於活動期間提供 VIP 專屬升級與配件加購組合。</li>
+            <li>排程 10/22 快速回訪，鎖定雙 11 前導需求。</li>
+            <li>推播線上預購連結給其家人帳號，擴大轉換。</li>
+          </ul>
+          <ul class="c360-list" data-scenario-block="support" hidden>
+            <li>優先告知維修進度，提供臨時備用機方案。</li>
+            <li>追加延長保固折扣券，維持 VIP 滿意度。</li>
+            <li>安排遠距諮詢，指導助聽器清潔流程。</li>
+          </ul>
+        </div>
+        <div class="c360-quick-actions">
+          <button type="button" class="btn ghost small">建立回訪計畫</button>
+          <button type="button" class="btn ghost small">啟動聽力測試</button>
+          <button type="button" class="btn primary small">新增服務工單</button>
+        </div>
+        <div class="c360-tags-block">
+          <span class="c360-chip">黃金會員</span>
+          <span class="c360-chip">助聽器旗艦款</span>
+          <span class="c360-chip">睡眠照護租賃</span>
+        </div>
+        <div class="c360-contact">
+          <h3>聯絡方式</h3>
+          <ul class="c360-contacts">
+            <li><span>手機</span><strong>0912-345-678</strong></li>
+            <li><span>Email</span><strong>elly.lin@example.com</strong></li>
+            <li><span>LINE</span><strong>@clinico_elly</strong></li>
+            <li><span>地址</span><strong>台北市大安區仁愛路 3 段 88 號</strong></li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="c360-content">
+        <section class="c360-grid">
+          <article class="c360-card">
+            <header>
+              <h2>客戶旅程重點</h2>
+              <button type="button" class="chip ghost">開啟旅程視圖</button>
+            </header>
+            <div class="c360-journey">
+              <div>
+                <span>最新活動</span>
+                <strong data-scenario-value data-today="AI 聽力體驗日" data-campaign="雙 11 旗艦體驗週" data-support="售後關懷週">AI 聽力體驗日</strong>
+                <p>體驗轉換率 <span data-scenario-value data-today="21%" data-campaign="34%" data-support="18%">21%</span></p>
+              </div>
+              <div>
+                <span>跨事業參與</span>
+                <strong>3 項</strong>
+                <p>助聽器、睡眠照護、電商配件</p>
+              </div>
+              <div>
+                <span>忠誠指標</span>
+                <strong data-scenario-value data-today="NPS 9" data-campaign="NPS 8" data-support="NPS 6">NPS 9</strong>
+                <p>上一季回饋問卷結果</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="c360-card">
+            <header>
+              <h2>IoT 配戴與健康數據</h2>
+              <button type="button" class="chip ghost">同步最新</button>
+            </header>
+            <div class="c360-iot">
+              <div>
+                <span>每日平均配戴</span>
+                <strong data-scenario-value data-today="6.2 小時" data-campaign="5.8 小時" data-support="4.1 小時">6.2 小時</strong>
+              </div>
+              <div>
+                <span>語音清晰度</span>
+                <strong data-scenario-value data-today="+12%" data-campaign="+9%" data-support="+5%">+12%</strong>
+              </div>
+              <div>
+                <span>睡眠品質指數</span>
+                <strong data-scenario-value data-today="82" data-campaign="78" data-support="69">82</strong>
+              </div>
+            </div>
+            <ul class="c360-list muted">
+              <li>助聽器電量健康，預估 3 天後需更換電池。</li>
+              <li>睡眠裝置過去 7 日平均 6.5 小時，兩晚出現呼吸干擾。</li>
+              <li>建議在下次回訪同步檢視睡眠報告。</li>
+            </ul>
+          </article>
+
+          <article class="c360-card">
+            <header>
+              <h2>待辦與提醒</h2>
+              <button type="button" class="chip ghost">匯出清單</button>
+            </header>
+            <ul class="c360-list" data-scenario-block="today">
+              <li><strong>10/22 PM</strong> 安排遠距聽力諮詢，確認最新測試結果。</li>
+              <li><strong>10/25</strong> 送出半年保養提醒，附加養護組優惠碼。</li>
+              <li><strong>10/27</strong> 追蹤睡眠照護 App 使用情況。</li>
+            </ul>
+            <ul class="c360-list" data-scenario-block="campaign" hidden>
+              <li><strong>10/28</strong> 整理活動前導回饋，設定 VIP 專線。</li>
+              <li><strong>10/30</strong> 推播雙 11 預購方案給家庭帳號。</li>
+              <li><strong>11/02</strong> 安排門市體驗場次人力。</li>
+            </ul>
+            <ul class="c360-list" data-scenario-block="support" hidden>
+              <li><strong>立即</strong> 更新 #SR-10544 進度，通知客戶維修狀態。</li>
+              <li><strong>今日</strong> 安排臨時備用機寄送。</li>
+              <li><strong>明日</strong> 跟進睡眠裝置異常，提供遠距指導。</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="c360-card c360-timeline">
+          <header>
+            <h2>互動與服務紀錄</h2>
+            <button type="button" class="chip ghost">查看完整歷程</button>
+          </header>
+          <div class="c360-timeline-columns">
+            <div>
+              <h3>購買紀錄</h3>
+              <ul class="timeline-list">
+                <li>
+                  <span class="timeline-date">2025-08-05</span>
+                  <div>
+                    <strong>AVERSON A80 旗艦助聽器</strong>
+                    <p>台北大安門市｜$ 89,000｜含 3 年保固</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="timeline-date">2025-06-22</span>
+                  <div>
+                    <strong>耳模與配件組合</strong>
+                    <p>線上商城自取｜$ 4,680</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="timeline-date">2025-03-12</span>
+                  <div>
+                    <strong>睡眠呼吸監測器租賃</strong>
+                    <p>科林睡得美｜月租 $ 2,400</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3>服務與回訪</h3>
+              <ul class="timeline-list">
+                <li>
+                  <span class="status status-success">完成</span>
+                  <div>
+                    <strong>助聽器聲學微調</strong>
+                    <p>2025-09-18｜聽力師 王佩瑜</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="status status-warning">進行中</span>
+                  <div>
+                    <strong>睡眠裝置雲端報告</strong>
+                    <p>預計 2025-10-25 完成｜客服中心</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="status status-info">提醒</span>
+                  <div>
+                    <strong>半年回診預約</strong>
+                    <p>2025-11-03 14:30｜台北大安門市</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3>行銷與互動</h3>
+              <ul class="timeline-list">
+                <li>
+                  <span class="status status-info">行銷</span>
+                  <div>
+                    <strong>AI 聽力體驗日參與</strong>
+                    <p>2025-10-12｜完成現場調整與問卷</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="status status-success">完成</span>
+                  <div>
+                    <strong>睡眠照護方案續租</strong>
+                    <p>2025-08-30｜續租 6 個月方案</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="status status-info">行銷</span>
+                  <div>
+                    <strong>VIP 年度健康禮包</strong>
+                    <p>2025-07-05｜已兌換</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="c360-grid">
+          <article class="c360-card">
+            <header>
+              <h2>家庭連結</h2>
+              <button type="button" class="chip ghost">管理家庭帳號</button>
+            </header>
+            <ul class="c360-contacts">
+              <li><span>配偶</span><strong>林冠廷｜耳鼻喉科醫院行政</strong></li>
+              <li><span>女兒</span><strong>林欣瑜｜APP 共用帳號</strong></li>
+              <li><span>備註</span><strong>女兒常協助線上預約</strong></li>
+            </ul>
+          </article>
+          <article class="c360-card">
+            <header>
+              <h2>相關指派</h2>
+              <button type="button" class="chip ghost">查看全部任務</button>
+            </header>
+            <ul class="c360-list muted">
+              <li>客服中心：追蹤 IoT 連線穩定度（負責人：吳孟潔）。</li>
+              <li>門市經理：安排 10/25 現場聽力檢測後回覆報告。</li>
+              <li>睡眠照護專員：確認新增的睡眠資料與家庭帳號同步。</li>
+            </ul>
+          </article>
+          <article class="c360-card">
+            <header>
+              <h2>資料完整度</h2>
+              <button type="button" class="chip ghost">治理看板</button>
+            </header>
+            <div class="c360-iot">
+              <div>
+                <span>個人資料</span>
+                <strong>100%</strong>
+              </div>
+              <div>
+                <span>IoT 設備</span>
+                <strong>2/2 已連結</strong>
+              </div>
+              <div>
+                <span>授權紀錄</span>
+                <strong>最新於 2025-08-05</strong>
+              </div>
+            </div>
+            <p class="muted">所有敏感資料均經客戶授權並通過最新的資料治理檢核。</p>
+          </article>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="war-room-footer">
+    <div class="footer-container">
+      <p>&copy; 2025 Clinico 科林儀器股份有限公司. Customer 360 模組 Demo。</p>
+      <p class="footer-note">本畫面為戰情室模擬環境，資料僅供展示之用。</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
